@@ -1,45 +1,247 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mudanzas Ebro — CRM</title><meta name="robots" content="noindex">
-<style>
-:root{--p:#c2410c;--sp:#ffffff}
-*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
-.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
-.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
-aside{background:var(--p);color:var(--sp);padding:18px 12px}
-.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
-.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
-aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
-aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
-main{padding:22px 26px;overflow:auto}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
-.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
-.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
-.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
-.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
-.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
-.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
-.carte h3{margin:0 0 10px;font-size:15px}
-.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
-td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
-.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
-ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
-.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
-.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
-.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
-@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
-</style></head><body>
-<div class="bandeau">Maqueta preparada para Mudanzas Ebro por Kalibra Studio</div>
-<div class="app"><aside><div class="logo"><b>ME</b>Mudanzas Ebro</div><a class="on">🚚 Mudanzas</a><a class="">📄 Presupuestos</a><a class="">👷 Equipos y camiones</a></aside>
-<main>
-<div class="top"><div><h1>Hola 👋</h1><p>Sus mudanzas, equipos, camiones y presupuestos en un mismo sitio, con los recordatorios incluidos.</p></div>
-<div class="actions"><span class="rech">Buscar…</span><span class="btn">+ Nuevo</span></div></div>
-<div class="kpis"><div class="kpi"><div class="kl">Mudanzas este mes</div><div class="kv">38</div><div class="ke">+6 vs mes anterior</div></div><div class="kpi"><div class="kl">Presupuestos pendientes</div><div class="kv">14</div><div class="ke">5 reclamados automáticamente</div></div><div class="kpi"><div class="kl">Facturado este mes</div><div class="kv">52.400 €</div><div class="ke">+12 %</div></div><div class="kpi"><div class="kl">Tasa de firma</div><div class="kv">41 %</div><div class="ke">+4 puntos</div></div></div>
-<div class="grille"><section class="carte"><h3>🚚 Mudanzas</h3><table><thead><tr><th>Fecha</th><th>Cliente</th><th>Origen → Destino</th><th>Volumen</th><th>Equipo</th><th>Estado</th></tr></thead><tbody><tr><td>09/12</td><td>Sr. Rubio</td><td>Zaragoza → Madrid</td><td>32 m³</td><td>Equipo A (3)</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>10/12</td><td>Sra. Calvo</td><td>Zaragoza → Zaragoza</td><td>18 m³</td><td>Equipo B (2)</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>11/12</td><td>Inversiones Morales S.L.</td><td>Madrid → Barcelona</td><td>55 m³</td><td>Equipo A + C</td><td><span class="pill" style="--c:#d97706">Pendiente</span></td></tr><tr><td>12/12</td><td>Sr. García</td><td>Zaragoza → Barcelona</td><td>26 m³</td><td>Equipo B (3)</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>13/12</td><td>Asesoría Lozano</td><td>Oficinas Zaragoza</td><td>40 m³</td><td>Equipo C (4)</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>15/12</td><td>Sra. Marín</td><td>Barcelona → Zaragoza</td><td>21 m³</td><td>—</td><td>Nuevo</td></tr></tbody></table></section>
-<div><section class="carte"><h3>⚡ Automatizaciones</h3><ul class="auto"><li><span class="dot"></span>Presupuesto sin firmar a los 3 días → recordatorio automático por WhatsApp</li><li><span class="dot"></span>Día antes de la mudanza → SMS al cliente con la hora de llegada del equipo</li><li><span class="dot"></span>Después de la mudanza → factura + petición de reseña en Google enviadas</li></ul></section>
-<div class="cta"><b>¿La quiere igual, con sus datos reales?</b><br>Basta con responder a nuestro correo.</div></div></div>
-<div class="grille2"><section class="carte"><h3>📄 Presupuestos</h3><table><thead><tr><th>N.º</th><th>Cliente</th><th>Importe</th><th>Enviado el</th><th>Estado</th></tr></thead><tbody><tr><td>P-1042</td><td>Sr. Díaz</td><td>1.850 €</td><td>02/12</td><td>Reclamado</td></tr><tr><td>P-1043</td><td>Sra. Herrero</td><td>3.200 €</td><td>03/12</td><td><span class="pill" style="--c:#16a34a">Firmado</span></td></tr><tr><td>P-1044</td><td>Talleres Soler S.L.</td><td>6.400 €</td><td>04/12</td><td><span class="pill" style="--c:#d97706">Pendiente</span></td></tr><tr><td>P-1045</td><td>Sr. Santos</td><td>980 €</td><td>04/12</td><td>Perdido</td></tr><tr><td>P-1046</td><td>Sra. Garrido</td><td>2.150 €</td><td>05/12</td><td>Nuevo</td></tr></tbody></table></section><section class="carte"><h3>👷 Equipos y camiones</h3><table><thead><tr><th>Equipo</th><th>Jefe de equipo</th><th>Camión</th><th>Disponibilidad</th></tr></thead><tbody><tr><td>Equipo A</td><td>Francisco</td><td>20 m³ — 5612 KTR</td><td><span class="pill" style="--c:#d97706">Ocupado</span></td></tr><tr><td>Equipo B</td><td>Diego</td><td>12 m³ — 8204 JPL</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr><tr><td>Equipo C</td><td>Youssef</td><td>30 m³ — 3771 LDS</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>Refuerzo</td><td>Pablo</td><td>—</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr><tr><td>Equipo D</td><td>Jorge</td><td>20 m³ — 9334 MFB</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr></tbody></table></section></div>
-<div class="fictif">Datos ficticios — ejemplo</div>
-</main></div></body></html>
+<title>Mudanzas Ebro</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--a:#c2410c;--ai:#ffffff;--a2:#c2410c;--f:"Figtree"}
+*{box-sizing:border-box}html,body{margin:0}
+body{font:13.5px/1.45 var(--f),-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bg);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"cv11" 1}
+:root{--tx:#18202b;--mu:#6a7382;--ln:#e8eaee;--bg:#f6f7f9;--pn:#fff;--ok:#15803d;--ko:#c2410c;--wait:#b45309;--info:#475569;
+--at:color-mix(in srgb,var(--a) 9%,#fff);--am:color-mix(in srgb,var(--a) 22%,#fff)}
+a{color:inherit;text-decoration:none;cursor:default}b{font-weight:600}
+.i{flex:none;vertical-align:-3px}
+.mu{color:var(--mu)}.sm{font-size:12px}.r{text-align:right}.grow{flex:1;min-width:0}
+.app{display:flex;min-height:100vh}
+.nav{flex:none;display:flex;flex-direction:column;gap:2px;padding:14px 10px}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 18px;font-weight:700;font-size:14.5px;letter-spacing:-.01em;line-height:1.2}
+.lg{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--a);color:var(--ai);font-size:12.5px;font-weight:700;flex:none;letter-spacing:.02em}
+.nav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:7px;font-weight:500;color:var(--nm)}
+.nav a.on{background:var(--nb);color:var(--nt)}
+.nav .sep{flex:1}
+.nav small{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--nm);opacity:.7;padding:14px 10px 4px}
+.main{flex:1;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:12px 26px;border-bottom:1px solid var(--ln);background:var(--pn)}
+.top h1{font-size:17px;margin:0;font-weight:650;letter-spacing:-.015em}.top .crumb{color:var(--mu);font-size:12.5px}
+.top .sp{flex:1}
+.srch{display:flex;align-items:center;gap:8px;border:1px solid var(--ln);border-radius:8px;padding:6px 10px;color:#9aa1ad;min-width:200px;background:var(--pn)}
+.srch kbd{margin-left:auto;font:11px var(--f);border:1px solid var(--ln);border-radius:4px;padding:0 5px;color:var(--mu)}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--a);color:var(--ai);border-radius:8px;padding:7px 12px;font-weight:600;font-size:13px}
+.btn.gh{background:var(--pn);color:var(--tx);border:1px solid var(--ln)}
+.ib{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;border:1px solid var(--ln);color:var(--mu);position:relative;background:var(--pn)}
+.ib .dot{position:absolute;top:6px;right:7px;width:7px;height:7px;border-radius:50%;background:var(--ko);border:2px solid var(--pn)}
+.content{padding:20px 26px 90px;display:flex;flex-direction:column;gap:16px}
+.g{display:grid;gap:16px;align-items:start}.g>div{display:flex;flex-direction:column;gap:16px;min-width:0}
+.g-21{grid-template-columns:minmax(0,2.1fr) minmax(290px,1fr)}.g-12{grid-template-columns:minmax(300px,1fr) minmax(0,1.6fr)}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr))}.g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pn{background:var(--pn);border:1px solid var(--ln);border-radius:var(--rd,10px);min-width:0;overflow:hidden}
+.pn>header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--ln)}
+.pn>header h3{margin:0;font-size:13.5px;font-weight:650;display:flex;align-items:center;gap:8px;flex:1;letter-spacing:-.005em}
+.pn>header h3 .i{color:var(--a2)}
+.lk{display:inline-flex;align-items:center;gap:2px;color:var(--a2);font-size:12.5px;font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:7px;padding:2px;gap:2px;background:var(--bg)}
+.seg a{padding:3px 9px;border-radius:5px;font-size:12px;color:var(--mu);font-weight:500;display:inline-flex;align-items:center}
+.seg a.on{background:var(--pn);color:var(--tx);box-shadow:0 1px 2px rgba(16,24,40,.08)}
+.tag{font-size:11.5px;color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,#fff);padding:2px 8px;border-radius:99px;font-weight:600}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:550;white-space:nowrap;color:var(--c);padding:2px 8px 2px 7px;border-radius:99px;background:color-mix(in srgb,var(--c) 9%,#fff)}
+.st i{width:6px;height:6px;border-radius:50%;background:var(--c)}
+.st-ok{--c:var(--ok)}.st-ko{--c:var(--ko)}.st-wait{--c:var(--wait)}.st-info{--c:var(--info)}
+.av{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;flex:none;font-size:10.5px;font-weight:700;color:var(--h);background:color-mix(in srgb,var(--h) 14%,#fff);border:1.5px solid var(--pn);letter-spacing:.02em}
+.av.lg{width:40px;height:40px;font-size:14px}.av.xs{width:18px;height:18px;font-size:8.5px;border:0}
+.av-v{width:26px;height:26px;border-radius:50%;border:1.5px dashed var(--ln);flex:none}
+.bar{display:inline-block;flex:1;min-width:40px;height:6px;border-radius:9px;background:var(--ln);overflow:hidden;vertical-align:middle}
+.bar i{display:block;height:100%;background:var(--a);border-radius:9px}.bar.fine{height:4px;display:block;margin-top:5px}.bar.warn i{background:var(--wait)}
+.mt{font-weight:650;white-space:nowrap}
+.ref{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;color:var(--mu)}
+.tw{overflow:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:11.5px;font-weight:550;color:var(--mu);padding:9px 16px;border-bottom:1px solid var(--ln);white-space:nowrap;background:color-mix(in srgb,var(--bg) 60%,#fff)}
+td{padding:10px 16px;border-bottom:1px solid var(--ln);white-space:nowrap}
+tr:last-child td{border-bottom:0}table.compact td{padding:8px 16px}
+ul.rows{list-style:none;margin:0;padding:4px 0}
+ul.rows li{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--ln)}
+ul.rows li:last-child{border-bottom:0}
+ul.rows li>div:not(.pk){flex:1;min-width:0;display:flex;flex-direction:column}
+ul.rows li>.i{color:var(--a2)}
+.dt{display:flex;flex-direction:column;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;background:var(--at);color:var(--a2);flex:none;line-height:1.1}
+.dt b{font-size:13px}.dt small{font-size:10.5px}
+/* indicateurs */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{display:flex;gap:12px;align-items:flex-start}
+.kl{color:var(--mu);font-size:12px;font-weight:500}.kv{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-top:2px;line-height:1.2}
+.ke{font-size:11.5px;color:var(--ok);margin-top:3px;font-weight:550}.ke.neg{color:var(--ko)}
+.k-cartes .kpi,.k-bord .kpi,.k-doux .kpi{background:var(--pn);border:1px solid var(--ln);border-radius:var(--rd,10px);padding:14px 16px}
+.k-bord .kpi{border-top:3px solid var(--a)}
+.ki{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--at);color:var(--a2);flex:none}
+.k-strip{gap:0;background:var(--pn);border:1px solid var(--ln);border-radius:10px}
+.k-strip .kpi{padding:14px 18px;border-right:1px solid var(--ln);justify-content:space-between;align-items:flex-end}.k-strip .kpi:last-child{border:0}
+.k-plat{gap:0;border-bottom:1px solid var(--ln);padding-bottom:16px}
+.k-plat .kpi{padding:0 18px;border-left:1px solid var(--ln)}.k-plat .kpi:first-child{border:0;padding-left:0}
+.k-plat .kv{font-size:26px}
+.k-doux .kpi{border:0;box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ln)}
+.k-anneau .kpi{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:14px 16px}
+/* automatisations */
+.autos ul{list-style:none;margin:0;padding:4px 0}
+.autos.ligne ul{display:grid;grid-template-columns:repeat(3,1fr)}.autos.ligne li{border-bottom:0;border-right:1px solid var(--ln)}.autos.ligne li:last-child{border:0}
+.autos li{display:flex;gap:12px;padding:11px 16px;border-bottom:1px solid var(--ln)}.autos li:last-child{border:0}
+.autos li div{display:flex;flex-direction:column;gap:2px;min-width:0}.autos li b{font-weight:600}
+.autos li span{color:var(--mu);font-size:12.5px}.autos li small{color:#9aa1ad;font-size:11.5px;display:flex;align-items:center;gap:4px;margin-top:2px}
+.sw{flex:none;width:30px;height:18px;border-radius:99px;background:var(--a);position:relative;margin-top:1px}
+.sw i{position:absolute;top:2px;right:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+/* kanban */
+.kanban{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(176px,1fr);gap:12px;padding:14px 16px;overflow:auto;background:color-mix(in srgb,var(--bg) 70%,#fff)}
+.kh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.kh .n{font-size:12px;color:var(--mu);font-weight:600}
+.kc{background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;margin-bottom:8px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.kc .mu{font-size:12px;display:flex;align-items:center;gap:3px}
+.kf{display:flex;align-items:center;gap:8px;margin-top:6px}
+.kt{display:flex;align-items:center;gap:8px}
+.kc .kf{justify-content:space-between}
+/* gantt */
+.gantt{padding:6px 0 10px;overflow:auto}
+.gr{display:grid;grid-template-columns:180px minmax(520px,1fr);align-items:center;min-height:42px;border-bottom:1px solid var(--ln)}
+.gr:last-child{border:0}.gh{min-height:34px}
+.gn{display:flex;align-items:center;gap:9px;padding:0 16px;font-weight:550;font-size:13px;min-width:0}.gn span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gt{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:4px;padding:0 16px 0 0}
+.gh .gt span{font-size:11.5px;color:var(--mu);font-weight:550;text-align:center}
+.gb{display:flex;align-items:center;gap:6px;height:28px;border-radius:6px;padding:0 9px;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;color:color-mix(in srgb,var(--h) 80%,#000);background:color-mix(in srgb,var(--h) 13%,#fff);border-left:3px solid var(--h)}
+.gb.libre{background:repeating-linear-gradient(-45deg,#fff,#fff 5px,#f3f4f6 5px,#f3f4f6 10px);color:var(--mu);border-left-color:var(--ln);font-weight:500}
+.loc .gh .gt span{display:flex;flex-direction:column;line-height:1.15}.loc .gh .gt span b{font-size:13px;color:var(--tx)}
+.loc .gh .gt span.auj b{color:var(--a2)}
+.loc .gt{gap:2px}.loc .gr{grid-template-columns:200px minmax(640px,1fr)}
+.gb-ok{--h:var(--a)}.gb-wait{--h:#d97706}.gb-ko{--h:#dc2626}.gb-info{--h:#64748b}
+.vi{display:grid;place-items:center;width:28px;height:28px;border-radius:7px;background:var(--at);color:var(--a2);flex:none}
+/* agenda semaine */
+.agw{overflow:auto}
+.ag-h,.ag-r{display:grid;grid-template-columns:150px repeat(5,minmax(130px,1fr));min-width:820px}
+.ag-h>div{padding:9px 10px;font-size:12px;color:var(--mu);border-bottom:1px solid var(--ln);border-left:1px solid var(--ln)}.ag-h>div:first-child{border-left:0}
+.ag-h b{color:var(--tx)}
+.ag-r{border-bottom:1px solid var(--ln)}.ag-r:last-child{border:0}
+.ag-n{display:flex;align-items:center;gap:8px;padding:10px 14px;font-weight:600}
+.ag-c{border-left:1px solid var(--ln);padding:6px;display:flex;flex-direction:column;gap:5px;min-height:74px}
+.ev{border-radius:6px;padding:5px 8px;font-size:11.5px;display:flex;flex-direction:column;gap:1px;background:color-mix(in srgb,var(--c) 10%,#fff);border-left:3px solid var(--c);overflow:hidden}
+.ev b{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ev span{color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:3px}
+.ev .tm{font-weight:600;color:color-mix(in srgb,var(--c) 85%,#000)}
+.ev-ok{--c:var(--a)}.ev-wait{--c:#d97706}.ev-ko{--c:#dc2626}.ev-info{--c:#64748b}
+.ev em{font-style:normal;font-size:10.5px;color:var(--mu);display:flex;align-items:center;gap:3px}
+/* agenda du jour par colonne */
+.day{display:flex;overflow:auto;padding:0 0 10px}
+.dhrs{width:58px;flex:none}.dhrs .db span{position:absolute;right:8px;font-size:11px;color:#9aa1ad;transform:translateY(-7px)}
+.dc{flex:1;min-width:200px;border-left:1px solid var(--ln)}
+.dh{height:48px;display:flex;align-items:center;gap:8px;padding:0 12px;border-bottom:1px solid var(--ln)}
+.db{position:relative;background-image:linear-gradient(var(--ln) 1px,transparent 1px);background-size:100% var(--px,56px)}
+.dhrs .db{background:none}
+.dc .ev{position:absolute;left:6px;right:6px}
+.vs .db{--px:64px}
+/* calendrier */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(96px,1fr));overflow:auto}
+.cd{padding:8px 10px;font-size:11.5px;color:var(--mu);font-weight:600;border-bottom:1px solid var(--ln)}
+.cc{min-height:104px;border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:6px;display:flex;flex-direction:column;gap:4px}
+.cc:nth-child(7n){border-right:0}.cc.we{background:color-mix(in srgb,var(--bg) 70%,#fff)}
+.cn{font-size:12px;font-weight:600;color:var(--mu);width:22px;height:22px;display:grid;place-items:center;border-radius:50%}
+.cc.auj .cn{background:var(--a);color:var(--ai)}
+.ce{border-radius:5px;padding:4px 7px;font-size:11.5px;background:color-mix(in srgb,var(--c) 11%,#fff);border-left:3px solid var(--c);display:flex;flex-direction:column}
+.ce b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ce span{color:var(--mu);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ce-ok{--c:var(--a)}.ce-wait{--c:#d97706}.ce-ko{--c:#dc2626}.ce-info{--c:#64748b}
+.fiche .who{display:flex;gap:12px;align-items:center;padding:14px 16px 4px}.fiche .who div{display:flex;flex-direction:column}
+.route{margin:12px 16px;padding:12px 14px;border-radius:9px;background:var(--at);display:flex;flex-direction:column}
+.route>div:not(.ligne){display:flex;align-items:center;gap:10px}
+.route i{width:10px;height:10px;border-radius:50%;border:2.5px solid var(--a);background:#fff}.route i.fin{background:var(--a)}
+.route .ligne{height:20px;border-left:2px dashed color-mix(in srgb,var(--a) 50%,#fff);margin-left:4px}
+.kv3{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 16px}.kv3 div{display:flex;flex-direction:column;border:1px solid var(--ln);border-radius:8px;padding:8px 10px}
+.check{list-style:none;margin:12px 0 0;padding:8px 16px 14px;border-top:1px solid var(--ln)}
+.check li{display:flex;align-items:center;gap:9px;padding:5px 0;color:var(--mu)}.check li.ok{color:var(--tx)}
+.cb{display:grid;place-items:center;width:18px;height:18px;border-radius:5px;border:1.5px solid var(--ln);color:transparent}
+.check li.ok .cb{background:var(--a);border-color:var(--a);color:var(--ai)}
+.vehs{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;padding:14px 16px}
+.veh{border:1px solid var(--ln);border-radius:9px;padding:12px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.veh .vi{width:36px;height:36px}
+/* nettoyage */
+.tline{padding:10px 16px 14px;position:relative}
+.tl{display:grid;grid-template-columns:46px 14px 1fr;gap:10px;align-items:center;padding:6px 0;position:relative}
+.tl .tm{font-weight:600;font-size:12.5px;color:var(--mu)}
+.tl .pt{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 15%,#fff);justify-self:center}
+.tl-ok{--c:var(--ok)}.tl-ko{--c:var(--ko)}.tl-wait{--c:#cbd5e1}.tl-info{--c:#cbd5e1}
+.tc{display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid var(--ln);border-radius:8px;padding:8px 10px;min-width:0}
+.tc>div:first-child{display:flex;flex-direction:column;min-width:0}.tr{display:flex;align-items:center;gap:8px}
+.now{display:flex;align-items:center;gap:8px;margin:6px 0 6px 56px;color:var(--a2);font-size:11.5px;font-weight:700}
+.now:after{content:"";flex:1;height:2px;background:var(--a);border-radius:2px}
+.mat{padding:8px 16px 4px;overflow:auto}
+.mr{display:grid;grid-template-columns:minmax(150px,1.4fr) repeat(7,minmax(30px,1fr));gap:6px;align-items:center;padding:4px 0}
+.mr b{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mh span{font-size:11.5px;color:var(--mu);text-align:center;font-weight:600}
+.mr i,.leg i{display:block;height:24px;border-radius:5px}
+.m-ok{background:color-mix(in srgb,var(--a) 75%,#fff)}.m-p{background:var(--am)}.m-ko{background:#f59e0b}.m-0{background:repeating-linear-gradient(-45deg,#fff,#fff 4px,#f1f3f5 4px,#f1f3f5 8px)}
+.leg{display:flex;gap:16px;padding:6px 16px 14px;font-size:12px;color:var(--mu)}.leg span{display:flex;align-items:center;gap:6px}.leg i{width:14px;height:14px;border-radius:4px}
+.stars{display:flex;gap:1px;color:#e2e5ea}.stars .on{color:#f59e0b}.stars .on .i{fill:#f59e0b}
+/* location */
+.pk{display:flex;align-items:center;gap:8px;width:90px;flex:none}.pk.mx{flex-direction:column;align-items:flex-end;gap:0;width:96px}.pk.mx .bar{width:100%}
+ul.rows li>div:first-child .sm,.kc .mu{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ph{position:relative;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--bg);color:var(--mu);flex:none}
+.ph em{position:absolute;top:-5px;right:-6px;font-style:normal;font-size:10px;font-weight:700;background:var(--a);color:var(--ai);border-radius:99px;padding:0 5px;line-height:15px}
+/* auto-école */
+.pupils{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;padding:14px 16px}
+.pupil{display:flex;gap:12px;align-items:center;border:1px solid var(--ln);border-radius:10px;padding:10px 12px}
+.pupil>div:last-child{display:flex;flex-direction:column;gap:2px;min-width:0}
+.rg{position:relative;width:44px;height:44px;flex:none}.rg span{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;font-size:13px}
+.tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:3px}.tags .st{font-size:11px}
+/* santé */
+.pg{display:flex;align-items:center;gap:8px;margin-top:5px}
+.minichart{display:flex;justify-content:space-between;align-items:flex-end;padding:14px 16px;gap:16px}
+.minichart>div:first-child{display:flex;flex-direction:column}
+.cols{display:flex;align-items:flex-end;gap:5px;height:56px}.cols i{width:12px;border-radius:3px 3px 0 0;background:var(--am)}.cols i:last-child{background:var(--a)}
+/* immobilier */
+.biens{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;padding:16px}
+.bien{border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--pn)}
+.bien .img{position:relative;height:112px}.bien .img svg{display:block;width:100%;height:100%}
+.badge{position:absolute;top:8px;left:8px;font-size:11px;font-weight:600;background:rgba(255,255,255,.92);border-radius:99px;padding:2px 8px}
+.badge.x{background:var(--a);color:var(--ai)}
+.bc{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px}
+.bp{display:flex;justify-content:space-between;align-items:center;margin-top:6px}.prix{font-weight:700;font-size:15px;letter-spacing:-.01em}
+/* habillages */
+.h-rail .nav{width:64px;background:#14161b;align-items:center;padding:14px 0}
+.h-rail .nav a{width:40px;height:40px;justify-content:center;padding:0;color:#8b919c}.h-rail .nav a span{display:none}
+.h-rail .nav a.on{background:#262a32;color:#fff}.h-rail .brand{padding:0 0 18px}.h-rail .brand span{display:none}
+.h-rail .nav small{display:none}
+.h-rail .sub{width:210px;background:var(--pn);border-right:1px solid var(--ln);padding:18px 12px;display:flex;flex-direction:column;gap:2px}
+.h-rail .sub b.t{font-size:14.5px;padding:0 8px 4px;letter-spacing:-.01em}.h-rail .sub span.v{font-size:12px;color:var(--mu);padding:0 8px 14px}
+.h-rail .sub a{display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:7px;color:var(--mu);font-weight:500}
+.h-rail .sub a.on{background:var(--at);color:var(--a2)}.h-rail .sub a em{margin-left:auto;font-style:normal;font-size:11.5px;color:var(--mu)}
+.h-sombre .nav{width:226px;background:#0f1720;--nm:#a3adbb;--nb:rgba(255,255,255,.08);--nt:#fff}.h-sombre .brand{color:#fff}
+.h-sombre .nav a.on{box-shadow:inset 3px 0 0 var(--a)}
+.h-clair .nav,.h-doux .nav{width:226px;background:var(--pn);border-right:1px solid var(--ln);--nm:#5b6472;--nb:var(--at);--nt:var(--a2)}
+.h-doux{--bg:#f7f8fa;--rd:14px}.h-doux .nav{background:#fbfbfc}
+.h-haut .app{flex-direction:column}
+.h-haut .nav{flex-direction:row;align-items:center;gap:4px;padding:0 26px;height:56px;background:var(--pn);border-bottom:1px solid var(--ln);--nm:#5b6472;--nb:transparent;--nt:var(--tx)}
+.h-haut .nav a{height:56px;border-radius:0;padding:0 12px;box-shadow:inset 0 -2px 0 transparent}.h-haut .nav a.on{box-shadow:inset 0 -2px 0 var(--a)}
+.h-haut .nav a .i{display:none}.h-haut .brand{padding:0 18px 0 0}.h-haut .nav small{display:none}
+.h-haut .top{border-bottom:0;background:transparent;padding:22px 26px 4px}.h-haut .top h1{font-size:22px}
+.h-bande .nav{width:220px;background:var(--pn);border-right:1px solid var(--ln);--nm:#5b6472;--nb:var(--at);--nt:var(--a2)}
+.h-bande .top{background:var(--a);color:var(--ai);border:0;padding:18px 26px 70px}.h-bande .top .crumb{color:inherit;opacity:.8}
+.h-bande .top .srch{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25);color:inherit}.h-bande .top .srch kbd{color:inherit;border-color:rgba(255,255,255,.3)}
+.h-bande .top .btn{background:#fff;color:var(--a2)}.h-bande .top .ib{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25);color:inherit}
+.h-bande .content{margin-top:-58px}
+.h-bande .kb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.h-bande .kb .kpi{background:var(--pn);border-radius:10px;padding:14px 16px;box-shadow:0 4px 16px rgba(16,24,40,.08)}
+.k-anneau .kpi .ring{flex:none}
+/* bandeau maquette + appel */
+.mq{position:fixed;left:16px;bottom:16px;z-index:9;display:flex;align-items:center;gap:8px;background:#111827;color:#e5e7eb;font-size:12px;padding:7px 12px;border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.mq b{color:#fff}.mq i{width:6px;height:6px;border-radius:50%;background:#f6c453}
+.cta{position:fixed;right:16px;bottom:16px;z-index:9;max-width:330px;background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:14px 16px 14px 14px;box-shadow:0 10px 30px rgba(16,24,40,.14);display:flex;gap:12px}
+.cta .lg{width:34px;height:34px}.cta b{display:block;font-size:13.5px;line-height:1.3}.cta span{color:var(--mu);font-size:12.5px}
+.mb{display:none}.cta>div{padding-right:10px}
+.cta label{position:absolute;top:6px;right:10px;color:#9aa1ad;cursor:pointer;font-size:16px}
+#x:checked~.cta,.emb .cta,.emb .mq{display:none}#x{display:none}
+@media(max-width:1180px){.g-3{grid-template-columns:1fr 1fr}.g-3>section:last-child{grid-column:1/-1}}
+@media(max-width:980px){.nav,.h-rail .sub{display:none}.h-haut .nav{display:flex;overflow:auto}.h-haut .nav a{flex:none}
+.g-21,.g-12,.g-3,.g-2,.autos.ligne ul{grid-template-columns:1fr}.g-3>section:last-child{grid-column:auto}
+.kpis,.h-bande .kb{grid-template-columns:1fr 1fr}.k-strip .kpi:nth-child(2){border-right:0}.k-strip .kpi:nth-child(-n+2){border-bottom:1px solid var(--ln)}
+.k-plat{row-gap:16px}.k-plat .kpi:nth-child(3){border:0;padding-left:0}
+.top{padding:12px 16px;flex-wrap:wrap}.top .btn.gh{display:none}
+.mb{display:flex;align-items:center;gap:8px;font-weight:700;margin-bottom:10px}.mb .lg{width:26px;height:26px;font-size:11px;border-radius:7px}
+.h-haut .top .mb{display:none}.srch{display:none}.content{padding:16px 14px 150px}
+.k-strip .spark{display:none}.cta{left:12px;right:12px;bottom:56px;max-width:none}.mq{left:12px;right:12px;bottom:12px;justify-content:center}}
+</style></head>
+<body class="h-haut m-demenagement"><script>if(window.top!==window.self)document.body.classList.add("emb")</script>
+<div class="app"><nav class="nav"><div class="brand"><span class="lg">ME</span><span>Mudanzas Ebro</span></div><a class=""><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Panel</span></a><a class="on"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Mudanzas</span></a><a class=""><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z"/><path d="M14 2v6h6M9 13h7M9 17h5"/></svg><span>Presupuestos</span></a><a class=""><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg><span>Equipos y camiones</span></a><a class=""><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg><span>Clientes</span></a><a class=""><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6.5A7 7 0 1 0 17 17.5M4 10h9M4 14h9"/></svg><span>Facturación</span></a><span class="sep"></span><span class="srch"><svg class="i" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Buscar…</span><span class="ib" style="margin-left:8px"><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><i class="dot"></i></span></nav><div class="main"><div class="top"><div><div class="mb"><span class="lg">ME</span>Mudanzas Ebro</div><h1>Mudanzas Ebro</h1><div class="crumb">Sus mudanzas, equipos, camiones y presupuestos en un mismo sitio, con los recordatorios incluidos.</div></div><span class="sp"></span><span class="btn gh"><svg class="i" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg> Exportar</span><span class="btn"><svg class="i" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Nuevo</span></div><div class="content"><div class="kpis k-plat"><div class="kpi"><div><div class="kl">Mudanzas este mes</div><div class="kv">38</div><div class="ke ">+6 vs mes anterior</div></div></div><div class="kpi"><div><div class="kl">Presupuestos pendientes</div><div class="kv">14</div><div class="ke ">5 reclamados automáticamente</div></div></div><div class="kpi"><div><div class="kl">Facturado este mes</div><div class="kv">52.400 €</div><div class="ke ">+12 %</div></div></div><div class="kpi"><div><div class="kl">Tasa de firma</div><div class="kv">41 %</div><div class="ke ">+4 puntos</div></div></div></div><div class="g g-21"><div><section class="pn "><header><h3><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Mudanzas</h3><div class="seg"><a>Semana</a><a class="on">7 – 20 de diciembre de 2026</a></div></header><div class="cal"><div class="cd">Lun</div><div class="cd">Mar</div><div class="cd">Mié</div><div class="cd">Jue</div><div class="cd">Vie</div><div class="cd">Sáb</div><div class="cd">Dom</div><div class="cc  "><span class="cn">7</span></div><div class="cc auj "><span class="cn">8</span></div><div class="cc  "><span class="cn">9</span><div class="ce ce-ok"><b>Sr. Rubio</b><span>32 m³ · Equipo A</span></div></div><div class="cc  "><span class="cn">10</span><div class="ce ce-ok"><b>Sra. Calvo</b><span>18 m³ · Equipo B</span></div></div><div class="cc  "><span class="cn">11</span><div class="ce ce-wait"><b>Inversiones Morales S.L.</b><span>55 m³ · Equipo A + C</span></div></div><div class="cc  we"><span class="cn">12</span><div class="ce ce-wait"><b>Sr. García</b><span>26 m³ · Equipo B</span></div></div><div class="cc  we"><span class="cn">13</span><div class="ce ce-ok"><b>Asesoría Lozano</b><span>40 m³ · Equipo C</span></div></div><div class="cc  "><span class="cn">14</span></div><div class="cc  "><span class="cn">15</span><div class="ce ce-info"><b>Sra. Marín</b><span>21 m³ · —</span></div></div><div class="cc  "><span class="cn">16</span></div><div class="cc  "><span class="cn">17</span></div><div class="cc  "><span class="cn">18</span></div><div class="cc  we"><span class="cn">19</span></div><div class="cc  we"><span class="cn">20</span></div></div></section><section class="pn "><header><h3><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg> Equipos y camiones</h3></header><div class="vehs"><div class="veh"><span class="vi"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><b>Equipo A</b><span class="mu sm">Francisco · 20 m³ — 5612 KTR</span><span class="st st-wait"><i></i>Ocupado</span></div><div class="veh"><span class="vi"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><b>Equipo B</b><span class="mu sm">Diego · 12 m³ — 8204 JPL</span><span class="st st-ok"><i></i>Disponible</span></div><div class="veh"><span class="vi"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><b>Equipo C</b><span class="mu sm">Youssef · 30 m³ — 3771 LDS</span><span class="st st-wait"><i></i>Planificado</span></div><div class="veh"><span class="vi"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><b>Refuerzo</b><span class="mu sm">Pablo · —</span><span class="st st-ok"><i></i>Disponible</span></div><div class="veh"><span class="vi"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><b>Equipo D</b><span class="mu sm">Jorge · 20 m³ — 9334 MFB</span><span class="st st-ok"><i></i>Disponible</span></div></div></section></div><div><section class="pn fiche"><header><h3><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> Próxima mudanza</h3><span class="st st-ok"><i></i>Confirmado</span></header><div class="who"><span class="av lg" style="--h:#ea580c" title="Sr. Rubio">R</span><div><b>Sr. Rubio</b><span class="mu">09/12 · 08:00</span></div></div><div class="route"><div><i></i><b>Valencia</b></div><div class="ligne"></div><div><i class="fin"></i><b>Torrent</b></div></div><div class="kv3"><div><span class="mu sm">m³</span><b>32 m³</b></div><div><span class="mu sm">Equipo</span><b>Equipo A (3)</b></div></div><ul class="check"><li class="ok"><span class="cb"><svg class="i" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>Presupuesto firmado</li><li class="ok"><span class="cb"><svg class="i" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>Señal recibida</li><li class="ok"><span class="cb"><svg class="i" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>Inventario validado</li><li class=""><span class="cb"><svg class="i" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>SMS del día anterior programado</li></ul></section><section class="pn "><header><h3><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z"/><path d="M14 2v6h6M9 13h7M9 17h5"/></svg> Presupuestos</h3><a class="lk">Ver todo <svg class="i" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></header><div class="tw"><table class="compact"><thead><tr><th>N.º</th><th>Cliente</th><th>Importe</th><th>Estado</th></tr></thead><tbody><tr><td>P-1042</td><td>Sr. Díaz</td><td>1.850 €</td><td><span class="st st-wait"><i></i>Reclamado</span></td></tr><tr><td>P-1043</td><td>Sra. Herrero</td><td>3.200 €</td><td><span class="st st-ok"><i></i>Firmado</span></td></tr><tr><td>P-1044</td><td>Talleres Soler S.L.</td><td>6.400 €</td><td><span class="st st-wait"><i></i>Pendiente</span></td></tr><tr><td>P-1045</td><td>Sr. Santos</td><td>980 €</td><td><span class="st st-ko"><i></i>Perdido</span></td></tr><tr><td>P-1046</td><td>Sra. Garrido</td><td>2.150 €</td><td><span class="st st-info"><i></i>Nuevo</span></td></tr></tbody></table></div></section><section class="pn autos "><header><h3><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> Automatizaciones</h3><span class="tag">3 · Activa</span></header><ul><li><span class="sw on"><i></i></span><div><b>Presupuesto sin firmar a los 3 días</b><span>→ recordatorio automático por WhatsApp</span><small><svg class="i" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> hace 3 min</small></div></li><li><span class="sw on"><i></i></span><div><b>Día antes de la mudanza</b><span>→ SMS al cliente con la hora de llegada del equipo</span><small><svg class="i" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> hace 12 min</small></div></li><li><span class="sw on"><i></i></span><div><b>Después de la mudanza</b><span>→ factura + petición de reseña en Google enviadas</span><small><svg class="i" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> hace 41 min</small></div></li></ul></section></div></div></div></div></div>
+<input type="checkbox" id="x"><div class="mq"><i></i><span>Maqueta preparada para Mudanzas Ebro por Kalibra Studio</span> · <span>Datos ficticios</span></div>
+<div class="cta"><label for="x">×</label><span class="lg">ME</span><div><b>¿La quiere igual, con sus datos reales?</b><span>Basta con responder a nuestro correo.</span></div></div>
+</body></html>
