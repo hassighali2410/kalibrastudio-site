@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aerotermia Levante — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#0f766e;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maqueta preparada para Aerotermia Levante por Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>AL</b>Aerotermia Levante</div><a class="on">🔧 Intervenciones</a><a class="">📄 Presupuestos</a><a class="">📅 Mantenimientos</a></aside>
+<main>
+<div class="top"><div><h1>Hola 👋</h1><p>Peticiones, presupuestos, instalaciones y mantenimientos: todo el seguimiento de sus clientes en un mismo sitio.</p></div>
+<div class="actions"><span class="rech">Buscar…</span><span class="btn">+ Nuevo</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Intervenciones esta semana</div><div class="kv">34</div><div class="ke">6 averías urgentes</div></div><div class="kpi"><div class="kl">Presupuestos pendientes</div><div class="kv">22</div><div class="ke">9 reclamados automáticamente</div></div><div class="kpi"><div class="kl">Contratos de mantenimiento</div><div class="kv">412</div><div class="ke">+28 este trimestre</div></div><div class="kpi"><div class="kl">Facturado este mes</div><div class="kv">64.300 €</div><div class="ke">+11 %</div></div></div>
+<div class="grille"><section class="carte"><h3>🔧 Intervenciones</h3><table><thead><tr><th>Fecha</th><th>Cliente</th><th>Ciudad</th><th>Tipo</th><th>Técnico</th><th>Estado</th></tr></thead><tbody><tr><td>Lun 09:00</td><td>Sr. Martínez</td><td>Valencia</td><td>Instalación aerotermia</td><td>Sergio</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>Lun 14:00</td><td>Sra. López</td><td>Madrid</td><td>Revisión caldera</td><td>Iván</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>Mar 08:30</td><td>Panadería Hermanos Ruiz</td><td>Valencia</td><td>Avería aire acondicionado</td><td>Sergio</td><td><span class="pill" style="--c:#dc2626">Urgente</span></td></tr><tr><td>Mar 11:00</td><td>Sr. Herrera</td><td>Barcelona</td><td>Visita técnica placas solares</td><td>Daniel</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>Mié 09:00</td><td>Sra. Domínguez</td><td>Madrid</td><td>Cambio de termo</td><td>Iván</td><td><span class="pill" style="--c:#d97706">Pendiente</span></td></tr><tr><td>Mié 15:00</td><td>Sr. Vázquez</td><td>Valencia</td><td>Mantenimiento anual</td><td>Daniel</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatizaciones</h3><ul class="auto"><li><span class="dot"></span>Petición de presupuesto recibida → llamada del comercial en menos de una hora + recordatorio si no se firma a los 5 días</li><li><span class="dot"></span>Un mes antes del mantenimiento anual → SMS al cliente con enlace para reservar</li><li><span class="dot"></span>Día antes de la intervención → confirmación al cliente con el nombre del técnico</li></ul></section>
+<div class="cta"><b>¿La quiere igual, con sus datos reales?</b><br>Basta con responder a nuestro correo.</div></div></div>
+<div class="grille2"><section class="carte"><h3>📄 Presupuestos</h3><table><thead><tr><th>N.º</th><th>Cliente</th><th>Proyecto</th><th>Importe</th><th>Estado</th></tr></thead><tbody><tr><td>P-1187</td><td>Sr. Jiménez</td><td>Aerotermia + suelo radiante</td><td>12.900 €</td><td>Reclamado</td></tr><tr><td>P-1188</td><td>Sra. Torres</td><td>Aire acondicionado 3 estancias</td><td>5.400 €</td><td><span class="pill" style="--c:#16a34a">Firmado</span></td></tr><tr><td>P-1189</td><td>Bodegas Alcázar S.L.</td><td>Placas solares 9 kWp</td><td>18.600 €</td><td><span class="pill" style="--c:#d97706">Pendiente</span></td></tr><tr><td>P-1190</td><td>Sr. Ramos</td><td>Caldera de gas</td><td>4.100 €</td><td>Perdido</td></tr><tr><td>P-1191</td><td>Sra. Iglesias</td><td>Aerotermia + ACS</td><td>15.200 €</td><td>Nuevo</td></tr></tbody></table></section><section class="carte"><h3>📅 Mantenimientos</h3><table><thead><tr><th>Cliente</th><th>Equipo</th><th>Última visita</th><th>Próxima</th><th>Aviso</th></tr></thead><tbody><tr><td>Sr. Peña</td><td>Caldera de gas</td><td>12/2025</td><td>12/2026</td><td>Recordatorio enviado</td></tr><tr><td>Sra. Cano</td><td>Aerotermia</td><td>01/2026</td><td>01/2027</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>Hotel Mirador</td><td>Aire por conductos</td><td>11/2025</td><td>11/2026</td><td>Retrasado</td></tr><tr><td>Sr. Medina</td><td>Estufa de pellets</td><td>10/2025</td><td>10/2026</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>Sra. Prieto</td><td>Termo eléctrico</td><td>02/2026</td><td>02/2027</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr></tbody></table></section></div>
+<div class="fictif">Datos ficticios — ejemplo</div>
+</main></div></body></html>

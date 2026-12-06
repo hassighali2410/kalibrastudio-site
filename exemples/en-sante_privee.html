@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riverside Physio Clinic — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#be123c;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Mockup prepared for Riverside Physio Clinic by Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>RP</b>Riverside Physio Clinic</div><a class="on">🗓️ Appointments</a><a class="">📈 Follow-ups</a><a class="">📄 Treatment plans</a></aside>
+<main>
+<div class="top"><div><h1>Hello 👋</h1><p>Patients, appointments, follow-ups and treatment plans: your clinic on one screen.</p></div>
+<div class="actions"><span class="rech">Search…</span><span class="btn">+ New</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Appointments this week</div><div class="kv">246</div><div class="ke">12 slots refilled</div></div><div class="kpi"><div class="kl">DNA rate</div><div class="kv">4%</div><div class="ke">-5 pts since reminders</div></div><div class="kpi"><div class="kl">Treatment plans pending</div><div class="kv">19</div><div class="ke">8 chased</div></div><div class="kpi"><div class="kl">New patients</div><div class="kv">37</div><div class="ke">+18%</div></div></div>
+<div class="grille"><section class="carte"><h3>🗓️ Appointments</h3><table><thead><tr><th>Time</th><th>Patient</th><th>Clinician</th><th>Reason</th><th>Reminder</th><th>Status</th></tr></thead><tbody><tr><td>08:30</td><td>Mrs Vaughan</td><td>Sarah (physio)</td><td>Session 4 / 10</td><td>Sent</td><td><span class="pill" style="--c:#16a34a">Confirmed</span></td></tr><tr><td>09:00</td><td>Mr Hamid</td><td>Sarah (physio)</td><td>Initial assessment</td><td>Sent</td><td><span class="pill" style="--c:#16a34a">Confirmed</span></td></tr><tr><td>09:30</td><td>Mrs Costello</td><td>James (physio)</td><td>Rehab</td><td>Sent</td><td><span class="pill" style="--c:#dc2626">Cancelled → slot offered</span></td></tr><tr><td>10:00</td><td>Mr Pritchard</td><td>James (physio)</td><td>Session 2 / 6</td><td>Sent</td><td><span class="pill" style="--c:#16a34a">Confirmed</span></td></tr><tr><td>10:30</td><td>Mrs Adeyemi</td><td>Sarah (physio)</td><td>Review</td><td>Sent</td><td><span class="pill" style="--c:#d97706">Pending</span></td></tr><tr><td>11:00</td><td>Mr Gardner</td><td>James (physio)</td><td><span class="pill" style="--c:#d97706">New patient</span></td><td>—</td><td><span class="pill" style="--c:#d97706">New</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automations</h3><ul class="auto"><li><span class="dot"></span>Day before the appointment → reminder text with a link to confirm or cancel</li><li><span class="dot"></span>Appointment cancelled → slot offered to patients on the waiting list</li><li><span class="dot"></span>Patient not seen for 10 days mid-programme → automatic follow-up</li></ul></section>
+<div class="cta"><b>Want this, with your real data?</b><br>Just reply to our email.</div></div></div>
+<div class="grille2"><section class="carte"><h3>📈 Follow-ups</h3><table><thead><tr><th>Patient</th><th>Programme</th><th>Sessions</th><th>Last seen</th><th>Action</th></tr></thead><tbody><tr><td>Mrs Vaughan</td><td>Lower back</td><td>4 / 10</td><td>Yesterday</td><td><span class="pill" style="--c:#16a34a">OK</span></td></tr><tr><td>Mr Roche</td><td>Post-op knee</td><td>7 / 15</td><td>12 days ago</td><td>To chase</td></tr><tr><td>Mrs Costello</td><td>Shoulder</td><td>2 / 8</td><td>5 days ago</td><td>Slot offered</td></tr><tr><td>Mr Bell</td><td>Ankle</td><td>9 / 10</td><td>3 days ago</td><td><span class="pill" style="--c:#16a34a">OK</span></td></tr><tr><td>Mrs Dunne</td><td>Neck</td><td>1 / 6</td><td>20 days ago</td><td>To chase</td></tr></tbody></table></section><section class="carte"><h3>📄 Treatment plans</h3><table><thead><tr><th>Patient</th><th>Treatment</th><th>Amount</th><th>Status</th></tr></thead><tbody><tr><td>Mr Hamid</td><td>10-session programme</td><td>£550</td><td>Chased</td></tr><tr><td>Mrs Adeyemi</td><td>Full assessment</td><td>£150</td><td><span class="pill" style="--c:#16a34a">Signed</span></td></tr><tr><td>Mr Lucas</td><td>Sports rehab programme</td><td>£360</td><td><span class="pill" style="--c:#d97706">Pending</span></td></tr><tr><td>Mrs Perry</td><td>6-month follow-up</td><td>£780</td><td><span class="pill" style="--c:#d97706">New</span></td></tr><tr><td>Mr Simmons</td><td>6-session programme</td><td>£330</td><td>Lost</td></tr></tbody></table></section></div>
+<div class="fictif">Sample data — example</div>
+</main></div></body></html>

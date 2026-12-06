@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bâtir Rhône Rénovation — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#b45309;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maquette préparée pour Bâtir Rhône Rénovation par Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>BR</b>Bâtir Rhône Rénovation</div><a class="on">🏗️ Chantiers</a><a class="">📄 Devis</a><a class="">👷 Planning équipes</a></aside>
+<main>
+<div class="top"><div><h1>Bonjour 👋</h1><p>Vos chantiers, devis et équipes au même endroit, avec les relances automatiques.</p></div>
+<div class="actions"><span class="rech">Rechercher…</span><span class="btn">+ Nouveau</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Chantiers en cours</div><div class="kv">12</div><div class="ke">3 démarrent cette semaine</div></div><div class="kpi"><div class="kl">Devis en attente</div><div class="kv">18</div><div class="ke">7 relancés automatiquement</div></div><div class="kpi"><div class="kl">Chiffre signé du mois</div><div class="kv">86 400 €</div><div class="ke">+14 % vs mois dernier</div></div><div class="kpi"><div class="kl">Taux de signature</div><div class="kv">38 %</div><div class="ke">+5 pts</div></div></div>
+<div class="grille"><section class="carte"><h3>🏗️ Chantiers</h3><table><thead><tr><th>Chantier</th><th>Client</th><th>Ville</th><th>Équipe</th><th>Avancement</th><th>Statut</th></tr></thead><tbody><tr><td>Rénovation cuisine</td><td>M. Lambert</td><td>Lyon</td><td>Équipe Karim</td><td>70 %</td><td><span class="pill" style="--c:#d97706">En cours</span></td></tr><tr><td>Ravalement façade</td><td>SCI Les Tilleuls</td><td>Paris</td><td>Équipe Thomas</td><td>35 %</td><td><span class="pill" style="--c:#d97706">En cours</span></td></tr><tr><td>Extension 25 m²</td><td>Mme Roche</td><td>Lyon</td><td>Équipe Karim</td><td>10 %</td><td><span class="pill" style="--c:#d97706">Planifié</span></td></tr><tr><td>Salle de bain PMR</td><td>M. Diallo</td><td>Marseille</td><td>Équipe Lucas</td><td>100 %</td><td><span class="pill" style="--c:#16a34a">Terminé</span></td></tr><tr><td>Toiture + isolation</td><td>M. et Mme Faure</td><td>Paris</td><td>Équipe Thomas</td><td>0 %</td><td><span class="pill" style="--c:#d97706">En attente acompte</span></td></tr><tr><td>Aménagement combles</td><td>Mme Girard</td><td>Lyon</td><td>—</td><td>0 %</td><td><span class="pill" style="--c:#d97706">Devis envoyé</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatisations</h3><ul class="auto"><li><span class="dot"></span>Devis non signé après 5 jours → relance automatique e-mail + WhatsApp</li><li><span class="dot"></span>Veille du chantier → message au client avec l&#x27;heure d&#x27;arrivée de l&#x27;équipe</li><li><span class="dot"></span>Fin de chantier → PV de réception, facture et demande d&#x27;avis Google envoyés</li></ul></section>
+<div class="cta"><b>Vous voulez la même, avec vos vraies données ?</b><br>Répondez simplement à notre e-mail.</div></div></div>
+<div class="grille2"><section class="carte"><h3>📄 Devis</h3><table><thead><tr><th>N°</th><th>Client</th><th>Montant</th><th>Envoyé le</th><th>Statut</th></tr></thead><tbody><tr><td>D-2311</td><td>M. Petit</td><td>14 200 €</td><td>28/11</td><td><span class="pill" style="--c:#d97706">Relancé</span></td></tr><tr><td>D-2312</td><td>Mme Morel</td><td>6 850 €</td><td>01/12</td><td><span class="pill" style="--c:#16a34a">Signé</span></td></tr><tr><td>D-2313</td><td>Copro. Pasteur</td><td>48 000 €</td><td>02/12</td><td><span class="pill" style="--c:#d97706">En attente</span></td></tr><tr><td>D-2314</td><td>M. Henry</td><td>3 400 €</td><td>03/12</td><td><span class="pill" style="--c:#dc2626">Perdu</span></td></tr><tr><td>D-2315</td><td>Mme Blanc</td><td>21 900 €</td><td>04/12</td><td><span class="pill" style="--c:#d97706">Nouveau</span></td></tr></tbody></table></section><section class="carte"><h3>👷 Planning équipes</h3><table><thead><tr><th>Équipe</th><th>Lundi</th><th>Mardi</th><th>Mercredi</th><th>Jeudi</th></tr></thead><tbody><tr><td>Équipe Karim</td><td>Lambert</td><td>Lambert</td><td>Roche</td><td>Roche</td></tr><tr><td>Équipe Thomas</td><td>Les Tilleuls</td><td>Les Tilleuls</td><td>Faure</td><td>Faure</td></tr><tr><td>Équipe Lucas</td><td>SAV Diallo</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td><td>Morel</td><td>Morel</td></tr><tr><td>Électricien</td><td>Roche</td><td>Lambert</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td><td>Faure</td></tr><tr><td>Plombier</td><td>Morel</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td><td>Lambert</td><td>SAV</td></tr></tbody></table></section></div>
+<div class="fictif">Données fictives — exemple</div>
+</main></div></body></html>

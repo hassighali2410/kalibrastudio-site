@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alquileres Costa — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#4d7c0f;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maqueta preparada para Alquileres Costa por Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>AC</b>Alquileres Costa</div><a class="on">📅 Reservas</a><a class="">🚐 Flota</a><a class="">📸 Revisiones</a></aside>
+<main>
+<div class="top"><div><h1>Hola 👋</h1><p>Reservas, flota, revisiones y fianzas: todo su alquiler en una sola pantalla.</p></div>
+<div class="actions"><span class="rech">Buscar…</span><span class="btn">+ Nuevo</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Alquileres en curso</div><div class="kv">27</div><div class="ke">4 devoluciones hoy</div></div><div class="kpi"><div class="kl">Ocupación</div><div class="kv">78 %</div><div class="ke">+9 puntos</div></div><div class="kpi"><div class="kl">Fianzas retenidas</div><div class="kv">11.600 €</div><div class="ke">3 por liberar</div></div><div class="kpi"><div class="kl">Facturado este mes</div><div class="kv">31.800 €</div><div class="ke">+15 %</div></div></div>
+<div class="grille"><section class="carte"><h3>📅 Reservas</h3><table><thead><tr><th>Del → al</th><th>Cliente</th><th>Equipo / vehículo</th><th>Oficina</th><th>Fianza</th><th>Estado</th></tr></thead><tbody><tr><td>06/12 → 08/12</td><td>Sr. Aguilar</td><td>Furgoneta 12 m³</td><td>Málaga</td><td>800 €</td><td><span class="pill" style="--c:#d97706">En curso</span></td></tr><tr><td>07/12 → 07/12</td><td>Construcciones Durán</td><td>Miniexcavadora 2,5 t</td><td>Madrid</td><td>1.500 €</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>07/12 → 14/12</td><td>Sra. Benítez</td><td>Turismo pequeño</td><td>Málaga</td><td>500 €</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>08/12 → 09/12</td><td>Sr. Fuentes</td><td>Remolque</td><td>Barcelona</td><td>300 €</td><td><span class="pill" style="--c:#d97706">Pendiente</span></td></tr><tr><td>05/12 → 06/12</td><td>Eventos Sur</td><td>Plataforma elevadora 12 m</td><td>Madrid</td><td>2.000 €</td><td>Retrasado</td></tr><tr><td>10/12 → 12/12</td><td>Sr. Carrasco</td><td>Furgoneta 20 m³</td><td>Málaga</td><td>800 €</td><td>Nuevo</td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatizaciones</h3><ul class="auto"><li><span class="dot"></span>Día antes de la devolución → aviso al cliente con la hora y la dirección</li><li><span class="dot"></span>Devolución sin daños → fianza liberada automáticamente</li><li><span class="dot"></span>Mantenimiento próximo → vehículo bloqueado en la agenda + aviso</li></ul></section>
+<div class="cta"><b>¿La quiere igual, con sus datos reales?</b><br>Basta con responder a nuestro correo.</div></div></div>
+<div class="grille2"><section class="carte"><h3>🚐 Flota</h3><table><thead><tr><th>Vehículo / equipo</th><th>Matrícula / n.º</th><th>Km / horas</th><th>Próximo mantenimiento</th><th>Disponibilidad</th></tr></thead><tbody><tr><td>Furgoneta 12 m³</td><td>2214 KLM</td><td>48.200 km</td><td>50.000 km</td><td><span class="pill" style="--c:#d97706">Ocupado</span></td></tr><tr><td>Furgoneta 20 m³</td><td>9087 LPA</td><td>31.900 km</td><td>40.000 km</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr><tr><td>Miniexcavadora 2,5 t</td><td>MX-07</td><td>1.210 h</td><td>1.250 h</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>Plataforma 12 m</td><td>PE-03</td><td>640 h</td><td>800 h</td><td><span class="pill" style="--c:#d97706">Ocupado</span></td></tr><tr><td>Turismo pequeño</td><td>1152 MRT</td><td>12.400 km</td><td>20.000 km</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr></tbody></table></section><section class="carte"><h3>📸 Revisiones</h3><table><thead><tr><th>Fecha</th><th>Cliente</th><th>Tipo</th><th>Daños</th></tr></thead><tbody><tr><td>05/12</td><td>Sr. Aguilar</td><td>Entrega</td><td>Ninguno</td></tr><tr><td>04/12</td><td>Eventos Sur</td><td>Entrega</td><td>Arañazo puerta trasera</td></tr><tr><td>04/12</td><td>Sra. Pastor</td><td>Devolución</td><td>Ninguno</td></tr><tr><td>03/12</td><td>Reformas Ferrer</td><td>Devolución</td><td>Cazo por revisar</td></tr><tr><td>02/12</td><td>Sr. Lorenzo</td><td>Devolución</td><td>Ninguno</td></tr></tbody></table></section></div>
+<div class="fictif">Datos ficticios — ejemplo</div>
+</main></div></body></html>

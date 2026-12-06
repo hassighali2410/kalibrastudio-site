@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Centre Kiné Pasteur — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#be123c;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maquette préparée pour Centre Kiné Pasteur par Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>CK</b>Centre Kiné Pasteur</div><a class="on">🗓️ Rendez-vous</a><a class="">📈 Suivis</a><a class="">📄 Devis de soins</a></aside>
+<main>
+<div class="top"><div><h1>Bonjour 👋</h1><p>Patients, rendez-vous, suivis et devis de soins : votre centre sur un seul écran.</p></div>
+<div class="actions"><span class="rech">Rechercher…</span><span class="btn">+ Nouveau</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Rendez-vous cette semaine</div><div class="kv">246</div><div class="ke">12 créneaux reproposés</div></div><div class="kpi"><div class="kl">Taux d&#x27;absence</div><div class="kv">4 %</div><div class="ke">-5 pts depuis les rappels</div></div><div class="kpi"><div class="kl">Devis de soins en attente</div><div class="kv">19</div><div class="ke">8 relancés</div></div><div class="kpi"><div class="kl">Nouveaux patients</div><div class="kv">37</div><div class="ke">+18 %</div></div></div>
+<div class="grille"><section class="carte"><h3>🗓️ Rendez-vous</h3><table><thead><tr><th>Heure</th><th>Patient</th><th>Praticien</th><th>Motif</th><th>Rappel</th><th>Statut</th></tr></thead><tbody><tr><td>08:30</td><td>Mme Vidal</td><td>Dr Martin</td><td>Séance 4 / 10</td><td>Envoyé</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>09:00</td><td>M. Haddad</td><td>Dr Martin</td><td>Bilan initial</td><td>Envoyé</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>09:30</td><td>Mme Costa</td><td>Mme Leroux</td><td>Rééducation</td><td>Envoyé</td><td><span class="pill" style="--c:#dc2626">Annulé → reproposé</span></td></tr><tr><td>10:00</td><td>M. Petitjean</td><td>Mme Leroux</td><td>Séance 2 / 6</td><td>Envoyé</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>10:30</td><td>Mme Ndiaye</td><td>Dr Martin</td><td>Contrôle</td><td>Envoyé</td><td><span class="pill" style="--c:#d97706">En attente</span></td></tr><tr><td>11:00</td><td>M. Garnier</td><td>Mme Leroux</td><td><span class="pill" style="--c:#d97706">Nouveau patient</span></td><td>—</td><td><span class="pill" style="--c:#d97706">Nouveau</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatisations</h3><ul class="auto"><li><span class="dot"></span>Veille du rendez-vous → SMS de rappel avec lien pour confirmer ou annuler</li><li><span class="dot"></span>Rendez-vous annulé → créneau reproposé aux patients en liste d&#x27;attente</li><li><span class="dot"></span>Patient sans venue depuis 10 jours en plein programme → relance automatique</li></ul></section>
+<div class="cta"><b>Vous voulez la même, avec vos vraies données ?</b><br>Répondez simplement à notre e-mail.</div></div></div>
+<div class="grille2"><section class="carte"><h3>📈 Suivis</h3><table><thead><tr><th>Patient</th><th>Programme</th><th>Séances</th><th>Dernière venue</th><th>Action</th></tr></thead><tbody><tr><td>Mme Vidal</td><td>Dos</td><td>4 / 10</td><td>Hier</td><td><span class="pill" style="--c:#16a34a">OK</span></td></tr><tr><td>M. Roche</td><td>Genou post-op</td><td>7 / 15</td><td>Il y a 12 j</td><td><span class="pill" style="--c:#d97706">À relancer</span></td></tr><tr><td>Mme Costa</td><td>Épaule</td><td>2 / 8</td><td>Il y a 5 j</td><td>Créneau proposé</td></tr><tr><td>M. Blanc</td><td>Cheville</td><td>9 / 10</td><td>Il y a 3 j</td><td><span class="pill" style="--c:#16a34a">OK</span></td></tr><tr><td>Mme Diaz</td><td>Cervicales</td><td>1 / 6</td><td>Il y a 20 j</td><td><span class="pill" style="--c:#d97706">À relancer</span></td></tr></tbody></table></section><section class="carte"><h3>📄 Devis de soins</h3><table><thead><tr><th>Patient</th><th>Soin</th><th>Montant</th><th>Statut</th></tr></thead><tbody><tr><td>M. Haddad</td><td>Programme 10 séances</td><td>650 €</td><td><span class="pill" style="--c:#d97706">Relancé</span></td></tr><tr><td>Mme Ndiaye</td><td><span class="pill" style="--c:#16a34a">Bilan complet</span></td><td>180 €</td><td>Accepté</td></tr><tr><td>M. Lucas</td><td>Programme sport</td><td>420 €</td><td><span class="pill" style="--c:#d97706">En attente</span></td></tr><tr><td>Mme Perret</td><td>Suivi 6 mois</td><td>900 €</td><td><span class="pill" style="--c:#d97706">Nouveau</span></td></tr><tr><td>M. Simon</td><td>Programme 6 séances</td><td>390 €</td><td>Refusé</td></tr></tbody></table></section></div>
+<div class="fictif">Données fictives — exemple</div>
+</main></div></body></html>

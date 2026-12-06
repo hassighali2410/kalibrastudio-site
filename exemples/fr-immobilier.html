@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agence du Parc — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#1d4ed8;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maquette préparée pour Agence du Parc par Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>AD</b>Agence du Parc</div><a class="on">🔑 Acquéreurs</a><a class="">🏠 Mandats</a><a class="">📅 Visites</a></aside>
+<main>
+<div class="top"><div><h1>Bonjour 👋</h1><p>Mandats, acquéreurs, visites et vendeurs : votre agence pilotée depuis un seul écran.</p></div>
+<div class="actions"><span class="rech">Rechercher…</span><span class="btn">+ Nouveau</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Mandats actifs</div><div class="kv">47</div><div class="ke">dont 12 exclusifs</div></div><div class="kpi"><div class="kl">Acquéreurs actifs</div><div class="kv">186</div><div class="ke">+23 ce mois</div></div><div class="kpi"><div class="kl">Visites cette semaine</div><div class="kv">29</div><div class="ke">8 deuxièmes visites</div></div><div class="kpi"><div class="kl">Compromis du mois</div><div class="kv">6</div><div class="ke">+2 vs mois dernier</div></div></div>
+<div class="grille"><section class="carte"><h3>🔑 Acquéreurs</h3><table><thead><tr><th>Acquéreur</th><th>Recherche</th><th>Budget</th><th>Secteur</th><th>Dernier contact</th><th>Statut</th></tr></thead><tbody><tr><td>M. et Mme Arnaud</td><td>T4 avec extérieur</td><td>420 000 €</td><td>Bordeaux</td><td>Hier</td><td>Visite prévue</td></tr><tr><td>Mme Chevalier</td><td>Studio investisseur</td><td>150 000 €</td><td>Bordeaux centre</td><td>Il y a 3 j</td><td><span class="pill" style="--c:#d97706">À relancer</span></td></tr><tr><td>M. Benali</td><td>Maison 5 pièces</td><td>380 000 €</td><td>Paris</td><td>Aujourd&#x27;hui</td><td>Offre faite</td></tr><tr><td>Mme Fabre</td><td>T2 lumineux</td><td>230 000 €</td><td>Lyon</td><td>Il y a 8 j</td><td><span class="pill" style="--c:#d97706">À relancer</span></td></tr><tr><td>M. Lemaire</td><td>Local commercial</td><td>300 000 €</td><td>Bordeaux</td><td>Il y a 2 j</td><td><span class="pill" style="--c:#d97706">Nouveau</span></td></tr><tr><td>Famille Ngoma</td><td>T3 près écoles</td><td>290 000 €</td><td>Paris</td><td>Hier</td><td><span class="pill" style="--c:#16a34a">Financement OK</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatisations</h3><ul class="auto"><li><span class="dot"></span>Nouveau bien → envoi automatique aux acquéreurs dont la recherche correspond</li><li><span class="dot"></span>Chaque lundi → compte rendu des visites envoyé à chaque vendeur</li><li><span class="dot"></span>Acquéreur sans contact depuis 7 jours → rappel au négociateur</li></ul></section>
+<div class="cta"><b>Vous voulez la même, avec vos vraies données ?</b><br>Répondez simplement à notre e-mail.</div></div></div>
+<div class="grille2"><section class="carte"><h3>🏠 Mandats</h3><table><thead><tr><th>Réf.</th><th>Bien</th><th>Prix</th><th>Type</th><th>Visites</th></tr></thead><tbody><tr><td>M-552</td><td>T3 72 m² balcon</td><td>312 000 €</td><td>Exclusif</td><td>9</td></tr><tr><td>M-553</td><td>Maison 140 m²</td><td>465 000 €</td><td>Simple</td><td>4</td></tr><tr><td>M-554</td><td>Studio 24 m²</td><td>139 000 €</td><td>Exclusif</td><td>12</td></tr><tr><td>M-555</td><td>T4 95 m² terrasse</td><td>398 000 €</td><td>Simple</td><td>2</td></tr><tr><td>M-556</td><td>Local 60 m²</td><td>210 000 €</td><td>Exclusif</td><td>1</td></tr></tbody></table></section><section class="carte"><h3>📅 Visites</h3><table><thead><tr><th>Date</th><th>Bien</th><th>Acquéreur</th><th>Négociateur</th><th>Retour</th></tr></thead><tbody><tr><td>Lun 10:00</td><td>M-552</td><td>M. et Mme Arnaud</td><td>Sophie</td><td>À saisir</td></tr><tr><td>Lun 17:30</td><td>M-554</td><td>Mme Chevalier</td><td>Yanis</td><td>Intéressée</td></tr><tr><td>Mar 12:00</td><td>M-553</td><td>Famille Ngoma</td><td>Sophie</td><td><span class="pill" style="--c:#d97706">Planifié</span></td></tr><tr><td>Mer 18:00</td><td>M-555</td><td>M. Benali</td><td>Yanis</td><td>Offre faite</td></tr><tr><td>Jeu 11:00</td><td>M-556</td><td>M. Lemaire</td><td>Sophie</td><td><span class="pill" style="--c:#d97706">Planifié</span></td></tr></tbody></table></section></div>
+<div class="fictif">Données fictives — exemple</div>
+</main></div></body></html>

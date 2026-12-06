@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mudanzas Ebro — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#c2410c;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maqueta preparada para Mudanzas Ebro por Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>ME</b>Mudanzas Ebro</div><a class="on">🚚 Mudanzas</a><a class="">📄 Presupuestos</a><a class="">👷 Equipos y camiones</a></aside>
+<main>
+<div class="top"><div><h1>Hola 👋</h1><p>Sus mudanzas, equipos, camiones y presupuestos en un mismo sitio, con los recordatorios incluidos.</p></div>
+<div class="actions"><span class="rech">Buscar…</span><span class="btn">+ Nuevo</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Mudanzas este mes</div><div class="kv">38</div><div class="ke">+6 vs mes anterior</div></div><div class="kpi"><div class="kl">Presupuestos pendientes</div><div class="kv">14</div><div class="ke">5 reclamados automáticamente</div></div><div class="kpi"><div class="kl">Facturado este mes</div><div class="kv">52.400 €</div><div class="ke">+12 %</div></div><div class="kpi"><div class="kl">Tasa de firma</div><div class="kv">41 %</div><div class="ke">+4 puntos</div></div></div>
+<div class="grille"><section class="carte"><h3>🚚 Mudanzas</h3><table><thead><tr><th>Fecha</th><th>Cliente</th><th>Origen → Destino</th><th>Volumen</th><th>Equipo</th><th>Estado</th></tr></thead><tbody><tr><td>09/12</td><td>Sr. Rubio</td><td>Zaragoza → Madrid</td><td>32 m³</td><td>Equipo A (3)</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>10/12</td><td>Sra. Calvo</td><td>Zaragoza → Zaragoza</td><td>18 m³</td><td>Equipo B (2)</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>11/12</td><td>Inversiones Morales S.L.</td><td>Madrid → Barcelona</td><td>55 m³</td><td>Equipo A + C</td><td><span class="pill" style="--c:#d97706">Pendiente</span></td></tr><tr><td>12/12</td><td>Sr. García</td><td>Zaragoza → Barcelona</td><td>26 m³</td><td>Equipo B (3)</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>13/12</td><td>Asesoría Lozano</td><td>Oficinas Zaragoza</td><td>40 m³</td><td>Equipo C (4)</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>15/12</td><td>Sra. Marín</td><td>Barcelona → Zaragoza</td><td>21 m³</td><td>—</td><td>Nuevo</td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatizaciones</h3><ul class="auto"><li><span class="dot"></span>Presupuesto sin firmar a los 3 días → recordatorio automático por WhatsApp</li><li><span class="dot"></span>Día antes de la mudanza → SMS al cliente con la hora de llegada del equipo</li><li><span class="dot"></span>Después de la mudanza → factura + petición de reseña en Google enviadas</li></ul></section>
+<div class="cta"><b>¿La quiere igual, con sus datos reales?</b><br>Basta con responder a nuestro correo.</div></div></div>
+<div class="grille2"><section class="carte"><h3>📄 Presupuestos</h3><table><thead><tr><th>N.º</th><th>Cliente</th><th>Importe</th><th>Enviado el</th><th>Estado</th></tr></thead><tbody><tr><td>P-1042</td><td>Sr. Díaz</td><td>1.850 €</td><td>02/12</td><td>Reclamado</td></tr><tr><td>P-1043</td><td>Sra. Herrero</td><td>3.200 €</td><td>03/12</td><td><span class="pill" style="--c:#16a34a">Firmado</span></td></tr><tr><td>P-1044</td><td>Talleres Soler S.L.</td><td>6.400 €</td><td>04/12</td><td><span class="pill" style="--c:#d97706">Pendiente</span></td></tr><tr><td>P-1045</td><td>Sr. Santos</td><td>980 €</td><td>04/12</td><td>Perdido</td></tr><tr><td>P-1046</td><td>Sra. Garrido</td><td>2.150 €</td><td>05/12</td><td>Nuevo</td></tr></tbody></table></section><section class="carte"><h3>👷 Equipos y camiones</h3><table><thead><tr><th>Equipo</th><th>Jefe de equipo</th><th>Camión</th><th>Disponibilidad</th></tr></thead><tbody><tr><td>Equipo A</td><td>Francisco</td><td>20 m³ — 5612 KTR</td><td><span class="pill" style="--c:#d97706">Ocupado</span></td></tr><tr><td>Equipo B</td><td>Diego</td><td>12 m³ — 8204 JPL</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr><tr><td>Equipo C</td><td>Youssef</td><td>30 m³ — 3771 LDS</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>Refuerzo</td><td>Pablo</td><td>—</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr><tr><td>Equipo D</td><td>Jorge</td><td>20 m³ — 9334 MFB</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr></tbody></table></section></div>
+<div class="fictif">Datos ficticios — ejemplo</div>
+</main></div></body></html>

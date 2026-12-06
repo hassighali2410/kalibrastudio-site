@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto-École Liberté — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#7c3aed;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maquette préparée pour Auto-École Liberté par Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>AÉ</b>Auto-École Liberté</div><a class="on">🚗 Planning leçons</a><a class="">🎓 Élèves</a><a class="">📋 Examens</a></aside>
+<main>
+<div class="top"><div><h1>Bonjour 👋</h1><p>Élèves, leçons, examens et paiements : votre auto-école sur un seul écran.</p></div>
+<div class="actions"><span class="rech">Rechercher…</span><span class="btn">+ Nouveau</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Élèves actifs</div><div class="kv">214</div><div class="ke">+31 ce mois</div></div><div class="kpi"><div class="kl">Leçons cette semaine</div><div class="kv">168</div><div class="ke">4 absences évitées</div></div><div class="kpi"><div class="kl">Taux de réussite</div><div class="kv">71 %</div><div class="ke">+6 pts</div></div><div class="kpi"><div class="kl">Impayés</div><div class="kv">2 340 €</div><div class="ke">11 relancés</div></div></div>
+<div class="grille"><section class="carte"><h3>🚗 Planning leçons</h3><table><thead><tr><th>Heure</th><th>Élève</th><th>Moniteur</th><th>Véhicule</th><th>Lieu</th><th>Statut</th></tr></thead><tbody><tr><td>08:00</td><td>Inès B.</td><td>Marc</td><td>Clio — AB-123</td><td>Lille gare</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>09:00</td><td>Lucas M.</td><td>Marc</td><td>Clio — AB-123</td><td>Agence</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>10:00</td><td>Sarah K.</td><td>Nadia</td><td>208 — CD-456</td><td>Paris</td><td>Rappel envoyé</td></tr><tr><td>11:00</td><td>Hugo P.</td><td>Nadia</td><td>208 — CD-456</td><td>Agence</td><td><span class="pill" style="--c:#dc2626">Annulé</span></td></tr><tr><td>14:00</td><td>Yasmine T.</td><td>Karim</td><td>Clio auto — EF-789</td><td>Lille lycée</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>15:00</td><td>Théo R.</td><td>Karim</td><td>Clio auto — EF-789</td><td>Agence</td><td><span class="pill" style="--c:#d97706">Planifié</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatisations</h3><ul class="auto"><li><span class="dot"></span>Veille de chaque leçon → SMS de rappel à l&#x27;élève</li><li><span class="dot"></span>Plus que 2 heures au forfait → proposition automatique d&#x27;heures supplémentaires</li><li><span class="dot"></span>Échéance non payée → relance automatique polie</li></ul></section>
+<div class="cta"><b>Vous voulez la même, avec vos vraies données ?</b><br>Répondez simplement à notre e-mail.</div></div></div>
+<div class="grille2"><section class="carte"><h3>🎓 Élèves</h3><table><thead><tr><th>Élève</th><th>Formule</th><th>Heures faites</th><th>Code</th><th>Paiement</th></tr></thead><tbody><tr><td>Inès B.</td><td>20 h</td><td>14 / 20</td><td>Obtenu</td><td><span class="pill" style="--c:#16a34a">Payé</span></td></tr><tr><td>Lucas M.</td><td>30 h</td><td>8 / 30</td><td><span class="pill" style="--c:#d97706">En cours</span></td><td>Échéancier</td></tr><tr><td>Sarah K.</td><td>Boîte auto</td><td>11 / 13</td><td>Obtenu</td><td><span class="pill" style="--c:#16a34a">Payé</span></td></tr><tr><td>Hugo P.</td><td>20 h</td><td>19 / 20</td><td>Obtenu</td><td><span class="pill" style="--c:#16a34a">Impayé</span></td></tr><tr><td>Yasmine T.</td><td>Accélérée</td><td>6 / 20</td><td>Obtenu</td><td><span class="pill" style="--c:#16a34a">Payé</span></td></tr></tbody></table></section><section class="carte"><h3>📋 Examens</h3><table><thead><tr><th>Date</th><th>Élève</th><th>Moniteur</th><th>Résultat</th></tr></thead><tbody><tr><td>12/12</td><td>Inès B.</td><td>Marc</td><td><span class="pill" style="--c:#d97706">Planifié</span></td></tr><tr><td>12/12</td><td>Hugo P.</td><td>Nadia</td><td><span class="pill" style="--c:#d97706">Planifié</span></td></tr><tr><td>28/11</td><td>Léa D.</td><td>Karim</td><td><span class="pill" style="--c:#16a34a">Réussi</span></td></tr><tr><td>28/11</td><td>Adam F.</td><td>Marc</td><td>Ajourné</td></tr><tr><td>21/11</td><td>Chloé V.</td><td>Nadia</td><td><span class="pill" style="--c:#16a34a">Réussi</span></td></tr></tbody></table></section></div>
+<div class="fictif">Données fictives — exemple</div>
+</main></div></body></html>

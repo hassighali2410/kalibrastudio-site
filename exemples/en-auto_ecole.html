@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clearway Driving School — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#7c3aed;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Mockup prepared for Clearway Driving School by Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>CD</b>Clearway Driving School</div><a class="on">🚗 Lesson diary</a><a class="">🎓 Pupils</a><a class="">📋 Practical tests</a></aside>
+<main>
+<div class="top"><div><h1>Hello 👋</h1><p>Pupils, lessons, tests and payments: your driving school on one screen.</p></div>
+<div class="actions"><span class="rech">Search…</span><span class="btn">+ New</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Active pupils</div><div class="kv">214</div><div class="ke">+31 this month</div></div><div class="kpi"><div class="kl">Lessons this week</div><div class="kv">168</div><div class="ke">4 no-shows avoided</div></div><div class="kpi"><div class="kl">Practical pass rate</div><div class="kv">61%</div><div class="ke">+6 pts</div></div><div class="kpi"><div class="kl">Unpaid</div><div class="kv">£1,980</div><div class="ke">11 reminders sent</div></div></div>
+<div class="grille"><section class="carte"><h3>🚗 Lesson diary</h3><table><thead><tr><th>Time</th><th>Pupil</th><th>Instructor</th><th>Car</th><th>Pick-up</th><th>Status</th></tr></thead><tbody><tr><td>08:00</td><td>Aisha B.</td><td>Mark</td><td>Corsa — AB21 CDE</td><td>Birmingham station</td><td><span class="pill" style="--c:#16a34a">Confirmed</span></td></tr><tr><td>09:00</td><td>Josh M.</td><td>Mark</td><td>Corsa — AB21 CDE</td><td>Office</td><td><span class="pill" style="--c:#16a34a">Confirmed</span></td></tr><tr><td>10:00</td><td>Chloe K.</td><td>Nicola</td><td>Fiesta — LK19 FGH</td><td>London</td><td>Reminder sent</td></tr><tr><td>11:00</td><td>Ben P.</td><td>Nicola</td><td>Fiesta — LK19 FGH</td><td>Office</td><td><span class="pill" style="--c:#dc2626">Cancelled</span></td></tr><tr><td>14:00</td><td>Sophie T.</td><td>Kieran</td><td>Yaris auto — YR22 JKL</td><td>Birmingham college</td><td><span class="pill" style="--c:#16a34a">Confirmed</span></td></tr><tr><td>15:00</td><td>Ryan R.</td><td>Kieran</td><td>Yaris auto — YR22 JKL</td><td>Office</td><td><span class="pill" style="--c:#d97706">Scheduled</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automations</h3><ul class="auto"><li><span class="dot"></span>Day before each lesson → reminder text to the pupil</li><li><span class="dot"></span>2 hours left on the package → automatic offer of extra lessons</li><li><span class="dot"></span>Missed instalment → polite automatic reminder</li></ul></section>
+<div class="cta"><b>Want this, with your real data?</b><br>Just reply to our email.</div></div></div>
+<div class="grille2"><section class="carte"><h3>🎓 Pupils</h3><table><thead><tr><th>Pupil</th><th>Package</th><th>Hours done</th><th>Theory test</th><th>Payment</th></tr></thead><tbody><tr><td>Aisha B.</td><td>20 hours</td><td>14 / 20</td><td>Passed</td><td><span class="pill" style="--c:#16a34a">Paid</span></td></tr><tr><td>Josh M.</td><td>30 hours</td><td>8 / 30</td><td>Booked</td><td>Instalments</td></tr><tr><td>Chloe K.</td><td>Automatic</td><td>11 / 15</td><td>Passed</td><td><span class="pill" style="--c:#16a34a">Paid</span></td></tr><tr><td>Ben P.</td><td>20 hours</td><td>19 / 20</td><td>Passed</td><td><span class="pill" style="--c:#16a34a">Unpaid</span></td></tr><tr><td>Sophie T.</td><td>Intensive</td><td>6 / 20</td><td>Passed</td><td><span class="pill" style="--c:#16a34a">Paid</span></td></tr></tbody></table></section><section class="carte"><h3>📋 Practical tests</h3><table><thead><tr><th>Date</th><th>Pupil</th><th>Instructor</th><th>Result</th></tr></thead><tbody><tr><td>12/12</td><td>Aisha B.</td><td>Mark</td><td><span class="pill" style="--c:#d97706">Scheduled</span></td></tr><tr><td>12/12</td><td>Ben P.</td><td>Nicola</td><td><span class="pill" style="--c:#d97706">Scheduled</span></td></tr><tr><td>28/11</td><td>Ellie D.</td><td>Kieran</td><td>Passed</td></tr><tr><td>28/11</td><td>Adam F.</td><td>Mark</td><td>Failed</td></tr><tr><td>21/11</td><td>Grace V.</td><td>Nicola</td><td>Passed</td></tr></tbody></table></section></div>
+<div class="fictif">Sample data — example</div>
+</main></div></body></html>

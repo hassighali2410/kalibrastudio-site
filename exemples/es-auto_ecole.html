@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autoescuela Triana — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#7c3aed;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maqueta preparada para Autoescuela Triana por Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>AT</b>Autoescuela Triana</div><a class="on">🚗 Agenda de prácticas</a><a class="">🎓 Alumnos</a><a class="">📋 Exámenes DGT</a></aside>
+<main>
+<div class="top"><div><h1>Hola 👋</h1><p>Alumnos, prácticas, exámenes y pagos: su autoescuela en una sola pantalla.</p></div>
+<div class="actions"><span class="rech">Buscar…</span><span class="btn">+ Nuevo</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Alumnos activos</div><div class="kv">214</div><div class="ke">+31 este mes</div></div><div class="kpi"><div class="kl">Prácticas esta semana</div><div class="kv">168</div><div class="ke">4 faltas evitadas</div></div><div class="kpi"><div class="kl">Aprobados a la primera</div><div class="kv">71 %</div><div class="ke">+6 puntos</div></div><div class="kpi"><div class="kl">Impagados</div><div class="kv">2.340 €</div><div class="ke">11 reclamados</div></div></div>
+<div class="grille"><section class="carte"><h3>🚗 Agenda de prácticas</h3><table><thead><tr><th>Hora</th><th>Alumno</th><th>Profesor</th><th>Coche</th><th>Punto de recogida</th><th>Estado</th></tr></thead><tbody><tr><td>08:00</td><td>Paula G.</td><td>Manuel</td><td>Ibiza — 4821 LKM</td><td>Sevilla estación</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>09:00</td><td>Adrián M.</td><td>Manuel</td><td>Ibiza — 4821 LKM</td><td>Autoescuela</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>10:00</td><td>Carmen R.</td><td>Elena</td><td>León — 7350 MBN</td><td>Madrid</td><td>Recordatorio enviado</td></tr><tr><td>11:00</td><td>Hugo P.</td><td>Elena</td><td>León — 7350 MBN</td><td>Autoescuela</td><td><span class="pill" style="--c:#dc2626">Cancelado</span></td></tr><tr><td>14:00</td><td>Nerea T.</td><td>Raúl</td><td>Clio automático — 2096 MFH</td><td>Sevilla instituto</td><td><span class="pill" style="--c:#16a34a">Confirmado</span></td></tr><tr><td>15:00</td><td>Marcos L.</td><td>Raúl</td><td>Clio automático — 2096 MFH</td><td>Autoescuela</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatizaciones</h3><ul class="auto"><li><span class="dot"></span>Día antes de cada práctica → SMS de aviso al alumno</li><li><span class="dot"></span>Quedan 2 prácticas del pack → propuesta automática de prácticas extra</li><li><span class="dot"></span>Plazo sin pagar → recordatorio automático y educado</li></ul></section>
+<div class="cta"><b>¿La quiere igual, con sus datos reales?</b><br>Basta con responder a nuestro correo.</div></div></div>
+<div class="grille2"><section class="carte"><h3>🎓 Alumnos</h3><table><thead><tr><th>Alumno</th><th>Pack</th><th>Prácticas hechas</th><th>Teórico</th><th>Pago</th></tr></thead><tbody><tr><td>Paula G.</td><td>20 prácticas</td><td>14 / 20</td><td><span class="pill" style="--c:#16a34a">Aprobado</span></td><td>Pagado</td></tr><tr><td>Adrián M.</td><td>30 prácticas</td><td>8 / 30</td><td><span class="pill" style="--c:#d97706">En curso</span></td><td>Pago a plazos</td></tr><tr><td>Carmen R.</td><td>Cambio automático</td><td>11 / 13</td><td><span class="pill" style="--c:#16a34a">Aprobado</span></td><td>Pagado</td></tr><tr><td>Hugo P.</td><td>20 prácticas</td><td>19 / 20</td><td><span class="pill" style="--c:#16a34a">Aprobado</span></td><td>Impagado</td></tr><tr><td>Nerea T.</td><td>Intensivo</td><td>6 / 20</td><td><span class="pill" style="--c:#16a34a">Aprobado</span></td><td>Pagado</td></tr></tbody></table></section><section class="carte"><h3>📋 Exámenes DGT</h3><table><thead><tr><th>Fecha</th><th>Alumno</th><th>Profesor</th><th>Resultado</th></tr></thead><tbody><tr><td>12/12</td><td>Paula G.</td><td>Manuel</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>12/12</td><td>Hugo P.</td><td>Elena</td><td><span class="pill" style="--c:#d97706">Planificado</span></td></tr><tr><td>28/11</td><td>Lucía D.</td><td>Raúl</td><td>Apto</td></tr><tr><td>28/11</td><td>Álex F.</td><td>Manuel</td><td>No apto</td></tr><tr><td>21/11</td><td>Sara V.</td><td>Elena</td><td>Apto</td></tr></tbody></table></section></div>
+<div class="fictif">Datos ficticios — ejemplo</div>
+</main></div></body></html>

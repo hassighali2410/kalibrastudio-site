@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loc&#x27;Utilitaires 31 — CRM</title><meta name="robots" content="noindex">
+<style>
+:root{--p:#4d7c0f;--sp:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:#f3f4f6}
+.bandeau{background:#111827;color:#e5e7eb;text-align:center;padding:7px 12px;font-size:12.5px}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 32px)}
+aside{background:var(--p);color:var(--sp);padding:18px 12px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin:0 6px 22px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+aside a{display:block;padding:9px 12px;border-radius:8px;margin:2px 0;opacity:.85;cursor:default}
+aside a.on{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
+main{padding:22px 26px;overflow:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.top h1{font-size:21px;margin:0}.top p{margin:3px 0 0;color:#6b7280}
+.actions{display:flex;gap:8px}.rech{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 12px;color:#9ca3af;min-width:180px}
+.btn{background:var(--p);color:var(--sp);border-radius:8px;padding:8px 14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.kl{color:#6b7280;font-size:12.5px}.kv{font-size:22px;font-weight:700;margin-top:4px}.ke{font-size:12px;color:#16a34a;margin-top:2px}
+.carte{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow:auto}
+.carte h3{margin:0 0 10px;font-size:15px}
+.grille{display:grid;grid-template-columns:2fr 1fr;gap:16px}.grille2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e5e7eb;padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid #f3f4f6;padding:8px 6px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white)}
+ul.auto{list-style:none;margin:0;padding:0}ul.auto li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;margin-top:6px;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.cta{background:var(--p);color:var(--sp);border-radius:12px;padding:16px 18px;margin-top:4px}.cta b{font-size:16px}
+.fictif{color:#9ca3af;font-size:12px;text-align:right;margin-top:6px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{display:none}.kpis{grid-template-columns:1fr 1fr}.grille,.grille2{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bandeau">Maquette préparée pour Loc&#x27;Utilitaires 31 par Kalibra Studio</div>
+<div class="app"><aside><div class="logo"><b>LU</b>Loc&#x27;Utilitaires 31</div><a class="on">📅 Réservations</a><a class="">🚐 Parc</a><a class="">📸 États des lieux</a></aside>
+<main>
+<div class="top"><div><h1>Bonjour 👋</h1><p>Réservations, parc, états des lieux et cautions : toute votre location sur un seul écran.</p></div>
+<div class="actions"><span class="rech">Rechercher…</span><span class="btn">+ Nouveau</span></div></div>
+<div class="kpis"><div class="kpi"><div class="kl">Locations en cours</div><div class="kv">27</div><div class="ke">4 retours aujourd&#x27;hui</div></div><div class="kpi"><div class="kl">Taux d&#x27;occupation</div><div class="kv">78 %</div><div class="ke">+9 pts</div></div><div class="kpi"><div class="kl">Cautions bloquées</div><div class="kv">11 600 €</div><div class="ke">3 à libérer</div></div><div class="kpi"><div class="kl">Chiffre du mois</div><div class="kv">31 800 €</div><div class="ke">+15 %</div></div></div>
+<div class="grille"><section class="carte"><h3>📅 Réservations</h3><table><thead><tr><th>Du → au</th><th>Client</th><th>Matériel / véhicule</th><th>Agence</th><th>Caution</th><th>Statut</th></tr></thead><tbody><tr><td>06/12 → 08/12</td><td>M. Roussel</td><td>Utilitaire 12 m³</td><td>Toulouse</td><td>800 €</td><td><span class="pill" style="--c:#d97706">En cours</span></td></tr><tr><td>07/12 → 07/12</td><td>BTP Durand</td><td>Mini-pelle 2,5 t</td><td>Paris</td><td>1 500 €</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>07/12 → 14/12</td><td>Mme Aubert</td><td>Citadine</td><td>Toulouse</td><td>500 €</td><td><span class="pill" style="--c:#16a34a">Confirmé</span></td></tr><tr><td>08/12 → 09/12</td><td>M. Ka</td><td>Remorque</td><td>Lyon</td><td>300 €</td><td><span class="pill" style="--c:#d97706">En attente paiement</span></td></tr><tr><td>05/12 → 06/12</td><td>Event Pro</td><td>Nacelle 12 m</td><td>Paris</td><td>2 000 €</td><td><span class="pill" style="--c:#dc2626">Retour en retard</span></td></tr><tr><td>10/12 → 12/12</td><td>M. Colin</td><td>Utilitaire 20 m³</td><td>Toulouse</td><td>800 €</td><td><span class="pill" style="--c:#d97706">Nouveau</span></td></tr></tbody></table></section>
+<div><section class="carte"><h3>⚡ Automatisations</h3><ul class="auto"><li><span class="dot"></span>Veille du retour → rappel au client avec l&#x27;heure et l&#x27;adresse</li><li><span class="dot"></span>Retour sans dommage → caution libérée automatiquement</li><li><span class="dot"></span>Seuil d&#x27;entretien bientôt atteint → véhicule bloqué au planning + alerte</li></ul></section>
+<div class="cta"><b>Vous voulez la même, avec vos vraies données ?</b><br>Répondez simplement à notre e-mail.</div></div></div>
+<div class="grille2"><section class="carte"><h3>🚐 Parc</h3><table><thead><tr><th>Véhicule / matériel</th><th>Immat. / n°</th><th>Km / heures</th><th>Prochain entretien</th><th>Dispo</th></tr></thead><tbody><tr><td>Utilitaire 12 m³</td><td>GH-221-KL</td><td>48 200 km</td><td>50 000 km</td><td><span class="pill" style="--c:#d97706">Occupé</span></td></tr><tr><td>Utilitaire 20 m³</td><td>GJ-908-PA</td><td>31 900 km</td><td>40 000 km</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr><tr><td>Mini-pelle 2,5 t</td><td>MP-07</td><td>1 210 h</td><td>1 250 h</td><td><span class="pill" style="--c:#d97706">Planifié</span></td></tr><tr><td>Nacelle 12 m</td><td>NA-03</td><td>640 h</td><td>800 h</td><td><span class="pill" style="--c:#d97706">Occupé</span></td></tr><tr><td>Citadine</td><td>GK-115-RT</td><td>12 400 km</td><td>20 000 km</td><td><span class="pill" style="--c:#16a34a">Disponible</span></td></tr></tbody></table></section><section class="carte"><h3>📸 États des lieux</h3><table><thead><tr><th>Date</th><th>Client</th><th>Type</th><th>Dommages</th></tr></thead><tbody><tr><td>05/12</td><td>M. Roussel</td><td>Départ</td><td>Aucun</td></tr><tr><td>04/12</td><td>Event Pro</td><td>Départ</td><td>Rayure porte AR</td></tr><tr><td>04/12</td><td>Mme Simon</td><td>Retour</td><td>Aucun</td></tr><tr><td>03/12</td><td>BTP Ferreira</td><td>Retour</td><td>Godet à vérifier</td></tr><tr><td>02/12</td><td>M. Haddad</td><td>Retour</td><td>Aucun</td></tr></tbody></table></section></div>
+<div class="fictif">Données fictives — exemple</div>
+</main></div></body></html>

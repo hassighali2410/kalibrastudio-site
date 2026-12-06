@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalibra Studio — logiciels de gestion sur mesure pour PME</title>
+<meta name="description" content="CRM et outils de gestion sur mesure pour PME : devis, plannings, équipes terrain, relances automatiques. Première version en 2 à 3 semaines, puis un abonnement mensuel.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23102a43'/><path d='M10 8v16M10 16l9-8M13 14l7 10' stroke='%23f6c453' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--encre:#102a43;--encre2:#243b53;--mut:#5b6b7d;--fond:#fbfaf7;--carte:#fff;--ligne:#e6e2da;--or:#f6c453;--or2:#e0a92e;--vert:#2f855a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.04}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1}
+h3{font-size:21px;line-height:1.25}
+p{margin:0}
+.mut{color:var(--mut)}
+/* en-tête */
+header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--ligne)}
+.nav{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:600 20px Fraunces,serif;text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--encre);display:grid;place-items:center}
+.nav .liens{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.nav .liens a{text-decoration:none;color:var(--encre2)}
+.nav .liens a:hover{color:var(--encre);text-decoration:underline}
+.langues{display:flex;gap:2px;border:1px solid var(--ligne);border-radius:999px;padding:3px}
+.langues button{border:0;background:transparent;font:600 13px Inter,sans-serif;padding:6px 10px;border-radius:999px;cursor:pointer;color:var(--mut)}
+.langues button[aria-pressed=true]{background:var(--encre);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.or{background:var(--or);color:var(--encre)}.btn.or:hover{background:var(--or2)}
+.btn.encre{background:var(--encre);color:#fff}
+.btn.vide{border-color:var(--ligne);background:var(--carte)}
+.btn.petit{min-height:40px;padding:0 16px;font-size:14px}
+:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+/* héros */
+.heros{padding:clamp(48px,7vw,96px) 0 clamp(40px,6vw,80px)}
+.heros .g{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,4vw,64px);align-items:center}
+.pastille{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--vert);background:#e8f4ee;border-radius:999px;padding:6px 14px;margin-bottom:22px}
+.pastille b{width:8px;height:8px;border-radius:50%;background:var(--vert)}
+.heros p.sous{font-size:19px;color:var(--encre2);margin:22px 0 30px;max-width:54ch}
+.heros .cta{display:flex;gap:12px;flex-wrap:wrap}
+.heros .garanties{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-size:14.5px;color:var(--mut)}
+.heros .garanties span::before{content:"✓ ";color:var(--vert);font-weight:700}
+.ecran{background:#dfe5ec;border-radius:16px;padding:10px;box-shadow:0 30px 60px -20px rgba(16,42,67,.35);transform:rotate(-1deg)}
+.ecran .barre{display:flex;gap:6px;padding:4px 6px 10px}.ecran .barre i{width:10px;height:10px;border-radius:50%;background:#b8c2cc}
+.ecran .vue{position:relative;aspect-ratio:14/9;overflow:hidden;border-radius:8px;background:#fff}
+.ecran iframe{position:absolute;top:0;left:0;width:1400px;height:900px;border:0;transform-origin:0 0;pointer-events:none}
+/* sections */
+section{padding:clamp(56px,8vw,104px) 0}
+.tete{max-width:720px;margin-bottom:44px}.tete p{margin-top:14px;font-size:18px;color:var(--encre2)}
+.sombre{background:var(--encre);color:#fff}.sombre .tete p,.sombre .mut{color:#bcccdc}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.carte{background:var(--carte);border:1px solid var(--ligne);border-radius:16px;padding:28px}
+.sombre .carte{background:var(--encre2);border-color:#334e68}
+.carte .ico{font-size:28px;margin-bottom:14px}
+.carte h3{margin-bottom:10px}
+.etape .num{font:600 15px Inter,sans-serif;color:var(--encre);background:var(--or);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px}
+.etape .duree{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--or)}
+/* exemples */
+.filtres{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.grille{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ex{background:var(--carte);border:1px solid var(--ligne);border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.ex:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(16,42,67,.35)}
+.ex .ap{position:relative;aspect-ratio:14/9;overflow:hidden;background:#f1f4f7;border-bottom:1px solid var(--ligne)}
+.ex .ap iframe{position:absolute;top:0;left:0;width:1400px;height:900px;border:0;transform-origin:0 0;pointer-events:none}
+.ex .co{padding:14px 16px}.ex .co b{display:block;font-size:16px}.ex .co span{font-size:14px;color:var(--mut)}
+/* inclus */
+.inclus{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 40px;list-style:none;padding:0;margin:0}
+.inclus li{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--ligne)}
+.inclus li b{display:block}.inclus li span{color:var(--mut);font-size:15.5px}
+.inclus .i{font-size:22px;line-height:1.3}
+/* preuve */
+.preuve{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+.chiffres{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.chiffres div{background:var(--encre2);border-radius:14px;padding:22px}
+.chiffres b{display:block;font:600 22px Fraunces,serif;color:var(--or);margin-bottom:4px}
+/* faq */
+details{border-bottom:1px solid var(--ligne);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--mut)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--encre2);max-width:75ch}
+/* contact */
+.contact{background:var(--or);border-radius:24px;padding:clamp(36px,5vw,64px);display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.contact p{margin-top:14px;font-size:18px}
+.contact .actions{display:flex;flex-direction:column;gap:12px}
+footer{padding:36px 0;font-size:14px;color:var(--mut)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:980px){.heros .g,.preuve,.contact{grid-template-columns:1fr}.grille{grid-template-columns:repeat(2,1fr)}.ecran{transform:none}}
+@media(max-width:720px){.trois,.inclus{grid-template-columns:1fr}.nav .liens{display:none}.langues{margin-left:auto}.nav .btn{display:none}}
+@media(max-width:460px){.grille{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+  <a class="logo" href="#"><i><svg width="18" height="18" viewBox="0 0 32 32"><path d="M9 5v22M9 16l11-10M13 13l9 14" stroke="#f6c453" stroke-width="4" fill="none" stroke-linecap="round"/></svg></i>Kalibra Studio</a>
+  <nav class="liens"><a href="#methode" data-t="nav1"></a><a href="#exemples" data-t="nav2"></a><a href="#faq" data-t="nav3"></a></nav>
+  <div class="langues" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="es">ES</button><button data-l="en">EN</button></div>
+  <a class="btn encre petit" href="#contact" data-t="navcta"></a>
+</div></header>
+
+<main>
+<div class="heros"><div class="w g">
+  <div>
+    <div class="pastille"><b></b><span data-t="pastille"></span></div>
+    <h1 data-t="h1"></h1>
+    <p class="sous" data-t="sous"></p>
+    <div class="cta"><a class="btn or" href="#contact" data-t="cta1"></a><a class="btn vide" href="#exemples" data-t="cta2"></a></div>
+    <div class="garanties"><span data-t="g1"></span><span data-t="g2"></span><span data-t="g3"></span></div>
+  </div>
+  <div class="ecran" aria-hidden="true"><div class="barre"><i></i><i></i><i></i></div><div class="vue"><iframe id="heroFrame" tabindex="-1" loading="eager" title=""></iframe></div></div>
+</div></div>
+
+<section style="padding-top:0"><div class="w">
+  <div class="tete"><h2 data-t="pbT"></h2><p data-t="pbS"></p></div>
+  <div class="trois">
+    <div class="carte"><div class="ico">📊</div><h3 data-t="p1T"></h3><p class="mut" data-t="p1"></p></div>
+    <div class="carte"><div class="ico">💬</div><h3 data-t="p2T"></h3><p class="mut" data-t="p2"></p></div>
+    <div class="carte"><div class="ico">📞</div><h3 data-t="p3T"></h3><p class="mut" data-t="p3"></p></div>
+  </div>
+</div></section>
+
+<section class="sombre" id="methode"><div class="w">
+  <div class="tete"><h2 data-t="mT"></h2><p data-t="mS"></p></div>
+  <div class="trois">
+    <div class="carte etape"><div class="num">1</div><h3 data-t="e1T"></h3><p class="mut" data-t="e1"></p><span class="duree" data-t="e1d"></span></div>
+    <div class="carte etape"><div class="num">2</div><h3 data-t="e2T"></h3><p class="mut" data-t="e2"></p><span class="duree" data-t="e2d"></span></div>
+    <div class="carte etape"><div class="num">3</div><h3 data-t="e3T"></h3><p class="mut" data-t="e3"></p><span class="duree" data-t="e3d"></span></div>
+  </div>
+</div></section>
+
+<section id="exemples"><div class="w">
+  <div class="tete"><h2 data-t="xT"></h2><p data-t="xS"></p></div>
+  <div class="grille" id="grille"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <div class="tete"><h2 data-t="iT"></h2></div>
+  <ul class="inclus" id="inclus"></ul>
+</div></section>
+
+<section class="sombre"><div class="w preuve">
+  <div><h2 data-t="prT"></h2><p class="mut" style="margin-top:16px;font-size:18px" data-t="pr"></p></div>
+  <div class="chiffres">
+    <div><b data-t="c1b"></b><span class="mut" data-t="c1"></span></div>
+    <div><b data-t="c2b"></b><span class="mut" data-t="c2"></span></div>
+    <div><b data-t="c3b"></b><span class="mut" data-t="c3"></span></div>
+    <div><b data-t="c4b"></b><span class="mut" data-t="c4"></span></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="w" style="max-width:860px">
+  <div class="tete"><h2 data-t="fT"></h2></div>
+  <div id="faqListe"></div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="w">
+  <div class="contact">
+    <div><h2 data-t="ctT"></h2><p data-t="ctS"></p></div>
+    <div class="actions">
+      <a class="btn encre" id="mailto" href="mailto:david@kalibrastudio.com" data-t="ctB"></a>
+      <span style="text-align:center;font-weight:600">david@kalibrastudio.com</span>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 Kalibra Studio</span><span data-t="foot"></span></div></footer>
+
+<script>
+const METIERS = ["btp","energie","immobilier","auto_ecole","demenagement","nettoyage","location","sante_privee"];
+const T = {
+fr:{nav1:"Méthode",nav2:"Exemples",nav3:"Questions",navcta:"Demander ma maquette",
+pastille:"Maquette gratuite de votre futur outil",
+h1:"Le logiciel de gestion fait pour votre entreprise. Pas l'inverse.",
+sous:"Nous construisons des CRM et outils de gestion sur mesure pour les PME : devis, plannings, équipes terrain, relances automatiques par WhatsApp, SMS et e-mail. Première version utilisable en 2 à 3 semaines.",
+cta1:"Recevoir ma maquette gratuite",cta2:"Voir des exemples",g1:"Sans engagement",g2:"Construit à partir de vos outils actuels",g3:"Évolutions incluses",
+pbT:"Excel, WhatsApp et carnets : ça marche… jusqu'à ce que ça ne marche plus.",pbS:"Quand l'activité grandit, l'information s'éparpille et ce sont les clients qui en font les frais.",
+p1T:"Des devis oubliés",p1:"Un devis non relancé, c'est souvent un chantier qui part chez un concurrent. Personne n'a le temps de tout suivre à la main.",
+p2T:"Des équipes mal informées",p2:"Le planning change, l'adresse est dans un message, le technicien appelle le bureau. Tout le monde perd du temps.",
+p3T:"Aucune vue d'ensemble",p3:"Combien de demandes ce mois-ci ? Qu'est-ce qui est en retard ? La réponse existe, mais dans cinq fichiers différents.",
+mT:"Comment on travaille",mS:"Pas de logiciel standard à qui il faut s'adapter : l'outil s'adapte à votre façon de travailler.",
+e1T:"La maquette",e1:"On prépare une maquette de votre futur outil, à vos couleurs, avec vos vrais écrans. Vous voyez concrètement le résultat avant de décider.",e1d:"Gratuit · 48 h",
+e2T:"La construction",e2:"On construit l'outil avec vous à partir de ce que vous utilisez déjà (Excel, carnets, WhatsApp…) et on reprend vos données existantes.",e2d:"2 à 3 semaines",
+e3T:"L'abonnement",e3:"Un abonnement mensuel couvre l'hébergement, la maintenance, le support et les évolutions. Votre outil grandit avec votre entreprise.",e3d:"Mensuel · sans surprise",
+xT:"Des exemples par métier",xS:"Quelques maquettes réalisées pour des entreprises fictives. Cliquez pour les ouvrir en grand.",
+iT:"Ce que votre outil peut faire",
+inc:[["🔁","Relances automatiques","Devis, factures, rendez-vous : relancés tout seuls par e-mail, SMS ou WhatsApp."],["🗓️","Plannings et tournées","Chaque équipe sait où elle va demain, sur ordinateur comme sur téléphone."],["📈","Tableau de bord","Demandes, chiffre d'affaires, retards : tout d'un coup d'œil, en temps réel."],["📱","Accès mobile","Vos équipes terrain remplissent les fiches, photos et signatures depuis leur téléphone."],["🔗","Connecté à vos outils","Formulaires du site, téléphonie, comptabilité, agenda : on relie ce qui existe déjà."],["🤖","Assistants intelligents","Réponses aux questions courantes, prise de rendez-vous et tri des demandes automatisés."]],
+prT:"Déjà en production, tous les jours",pr:"Notre premier outil fait tourner une entreprise d'installation d'énergie : centre d'appels, tournées des techniciens, suivi des chantiers et assistants automatiques sur WhatsApp.",
+c1b:"Centre d'appels",c1:"fiches clients, rappels et statistiques par équipe",c2b:"Tournées",c2:"techniciens organisés par zone et par jour",c3b:"Chantiers",c3:"du premier appel à l'installation",c4b:"WhatsApp",c4:"confirmations et rappels envoyés automatiquement",
+fT:"Questions fréquentes",
+faq:[["Combien ça coûte ?","Chaque projet est chiffré après la maquette, selon le nombre d'écrans et d'automatisations. Vous connaissez le prix de la construction et de l'abonnement avant de vous engager."],["En combien de temps c'est prêt ?","Une première version utilisable en 2 à 3 semaines. On l'améliore ensuite avec vous, au fil de l'utilisation."],["Et si j'ai déjà un logiciel ?","On peut le remplacer, ou construire ce qui lui manque et le connecter à ce que vous avez déjà."],["Qu'est-ce que l'abonnement comprend ?","L'hébergement, les sauvegardes, la maintenance, le support et les évolutions demandées au fil du temps."],["Je ne suis pas à l'aise avec l'informatique.","C'est justement le principe : un outil simple, avec uniquement ce dont vous avez besoin, et nous restons disponibles pour vous accompagner."]],
+ctT:"Recevez la maquette de votre futur outil",ctS:"Dites-nous en deux lignes votre métier et ce qui vous fait perdre du temps. Vous recevez une maquette sous 48 h, gratuitement et sans engagement.",ctB:"Écrire à David",
+mailSujet:"Maquette pour mon entreprise",mailCorps:"Bonjour David,\n\nMon entreprise : \nMon métier : \nCe qui me fait perdre du temps : \n\nMerci !",
+foot:"Logiciels de gestion sur mesure pour PME",ex:"Voir la maquette"},
+es:{nav1:"Método",nav2:"Ejemplos",nav3:"Preguntas",navcta:"Pedir mi maqueta",
+pastille:"Maqueta gratuita de su futura herramienta",
+h1:"El software de gestión hecho para su empresa. No al revés.",
+sous:"Creamos CRM y herramientas de gestión a medida para pymes: presupuestos, agendas, equipos de campo, recordatorios automáticos por WhatsApp, SMS y e-mail. Primera versión operativa en 2 o 3 semanas.",
+cta1:"Recibir mi maqueta gratis",cta2:"Ver ejemplos",g1:"Sin compromiso",g2:"Construido a partir de sus herramientas actuales",g3:"Mejoras incluidas",
+pbT:"Excel, WhatsApp y cuadernos: funciona… hasta que deja de funcionar.",pbS:"Cuando el negocio crece, la información se dispersa y quienes lo notan son los clientes.",
+p1T:"Presupuestos olvidados",p1:"Un presupuesto sin seguimiento suele acabar en manos de la competencia. Nadie tiene tiempo de seguirlo todo a mano.",
+p2T:"Equipos mal informados",p2:"La agenda cambia, la dirección está en un mensaje, el técnico llama a la oficina. Todos pierden tiempo.",
+p3T:"Ninguna visión de conjunto",p3:"¿Cuántas solicitudes este mes? ¿Qué va con retraso? La respuesta existe, pero en cinco archivos distintos.",
+mT:"Cómo trabajamos",mS:"No es un programa estándar al que adaptarse: la herramienta se adapta a su forma de trabajar.",
+e1T:"La maqueta",e1:"Preparamos una maqueta de su futura herramienta, con sus colores y sus pantallas reales. Ve el resultado antes de decidir.",e1d:"Gratis · 48 h",
+e2T:"La construcción",e2:"Construimos la herramienta con usted a partir de lo que ya usa (Excel, cuadernos, WhatsApp…) y recuperamos sus datos.",e2d:"2 o 3 semanas",
+e3T:"La suscripción",e3:"Una cuota mensual cubre alojamiento, mantenimiento, soporte y mejoras. Su herramienta crece con su empresa.",e3d:"Mensual · sin sorpresas",
+xT:"Ejemplos por sector",xS:"Algunas maquetas hechas para empresas ficticias. Haga clic para abrirlas en grande.",
+iT:"Lo que puede hacer su herramienta",
+inc:[["🔁","Recordatorios automáticos","Presupuestos, facturas, citas: recordados solos por e-mail, SMS o WhatsApp."],["🗓️","Agendas y rutas","Cada equipo sabe adónde va mañana, en el ordenador y en el móvil."],["📈","Panel de control","Solicitudes, facturación, retrasos: todo de un vistazo, en tiempo real."],["📱","Acceso móvil","Sus equipos rellenan fichas, fotos y firmas desde el móvil."],["🔗","Conectado a sus herramientas","Formularios web, telefonía, contabilidad, agenda: conectamos lo que ya existe."],["🤖","Asistentes inteligentes","Respuestas a preguntas frecuentes, citas y clasificación de solicitudes automatizadas."]],
+prT:"Ya en producción, todos los días",pr:"Nuestra primera herramienta gestiona una empresa de instalaciones energéticas: centro de llamadas, rutas de técnicos, seguimiento de obras y asistentes automáticos en WhatsApp.",
+c1b:"Centro de llamadas",c1:"fichas de clientes, rellamadas y estadísticas por equipo",c2b:"Rutas",c2:"técnicos organizados por zona y por día",c3b:"Obras",c3:"de la primera llamada a la instalación",c4b:"WhatsApp",c4:"confirmaciones y recordatorios automáticos",
+fT:"Preguntas frecuentes",
+faq:[["¿Cuánto cuesta?","Cada proyecto se presupuesta después de la maqueta, según el número de pantallas y automatizaciones. Conoce el precio de la construcción y de la cuota antes de comprometerse."],["¿Cuánto tarda?","Una primera versión operativa en 2 o 3 semanas. Después la mejoramos con usted según el uso."],["¿Y si ya tengo un programa?","Podemos sustituirlo, o construir lo que le falta y conectarlo con lo que ya tiene."],["¿Qué incluye la suscripción?","Alojamiento, copias de seguridad, mantenimiento, soporte y las mejoras que pida con el tiempo."],["No se me da bien la informática.","Esa es la idea: una herramienta sencilla, solo con lo que necesita, y seguimos disponibles para acompañarle."]],
+ctT:"Reciba la maqueta de su futura herramienta",ctS:"Cuéntenos en dos líneas su sector y lo que le hace perder tiempo. Recibe una maqueta en 48 h, gratis y sin compromiso.",ctB:"Escribir a David",
+mailSujet:"Maqueta para mi empresa",mailCorps:"Hola David:\n\nMi empresa: \nMi sector: \nLo que me hace perder tiempo: \n\n¡Gracias!",
+foot:"Software de gestión a medida para pymes",ex:"Ver la maqueta"},
+en:{nav1:"How it works",nav2:"Examples",nav3:"FAQ",navcta:"Get my mockup",
+pastille:"Free mockup of your future system",
+h1:"Business software built around your company. Not the other way round.",
+sous:"We build custom CRMs and management tools for small businesses: quotes, scheduling, field teams, automatic follow-ups by WhatsApp, SMS and email. A first working version in 2 to 3 weeks.",
+cta1:"Get my free mockup",cta2:"See examples",g1:"No commitment",g2:"Built from the tools you already use",g3:"Improvements included",
+pbT:"Spreadsheets, WhatsApp and notebooks work… until they don't.",pbS:"As the business grows, information gets scattered — and customers are the ones who notice.",
+p1T:"Forgotten quotes",p1:"A quote nobody follows up often ends up with a competitor. No one has time to chase everything by hand.",
+p2T:"Teams out of the loop",p2:"The schedule changes, the address is buried in a message, the engineer calls the office. Everyone loses time.",
+p3T:"No overview",p3:"How many enquiries this month? What's running late? The answer exists — in five different files.",
+mT:"How we work",mS:"Not off-the-shelf software you have to bend around: the system fits the way you work.",
+e1T:"The mockup",e1:"We prepare a mockup of your future system, in your colours, with your real screens. You see the result before you decide.",e1d:"Free · 48 h",
+e2T:"The build",e2:"We build the system with you, starting from what you already use (spreadsheets, notebooks, WhatsApp…), and bring your existing data across.",e2d:"2 to 3 weeks",
+e3T:"The subscription",e3:"A monthly subscription covers hosting, maintenance, support and improvements. Your system grows with your business.",e3d:"Monthly · no surprises",
+xT:"Examples by trade",xS:"A few mockups made for fictional companies. Click to open them full size.",
+iT:"What your system can do",
+inc:[["🔁","Automatic follow-ups","Quotes, invoices, appointments: chased automatically by email, SMS or WhatsApp."],["🗓️","Scheduling and rounds","Every team knows where they're going tomorrow, on desktop and on mobile."],["📈","Dashboard","Enquiries, revenue, delays: everything at a glance, in real time."],["📱","Mobile access","Field teams fill in job sheets, photos and signatures from their phone."],["🔗","Connected to your tools","Website forms, phones, accounting, calendar: we link up what already exists."],["🤖","Smart assistants","Common questions answered, bookings taken and enquiries sorted automatically."]],
+prT:"Already running, every day",pr:"Our first system runs an energy installation company: call centre, engineer rounds, job tracking and automatic WhatsApp assistants.",
+c1b:"Call centre",c1:"customer records, call-backs and team statistics",c2b:"Rounds",c2:"engineers organised by area and by day",c3b:"Jobs",c3:"from the first call to installation",c4b:"WhatsApp",c4:"confirmations and reminders sent automatically",
+fT:"Frequently asked questions",
+faq:[["How much does it cost?","Every project is priced after the mockup, depending on the screens and automations. You know the build price and the subscription before you commit."],["How long does it take?","A first working version in 2 to 3 weeks. We then improve it with you as you use it."],["What if I already have software?","We can replace it, or build what it's missing and connect it to what you have."],["What does the subscription include?","Hosting, backups, maintenance, support and the improvements you ask for over time."],["I'm not very technical.","That's the point: a simple system with only what you need, and we're there to help."]],
+ctT:"Get a mockup of your future system",ctS:"Tell us in two lines what you do and what wastes your time. You'll get a mockup within 48 hours, free and with no commitment.",ctB:"Email David",
+mailSujet:"Mockup for my business",mailCorps:"Hi David,\n\nMy company: \nWhat we do: \nWhat wastes our time: \n\nThanks!",
+foot:"Custom business software for small companies",ex:"View mockup"}
+};
+const NOMS = {fr:{btp:"BTP / rénovation",energie:"Chauffage / clim / solaire",immobilier:"Agence immobilière",auto_ecole:"Auto-école",demenagement:"Déménagement",nettoyage:"Nettoyage",location:"Location de matériel",sante_privee:"Centre de soins"},
+es:{btp:"Reformas / construcción",energie:"Climatización / solar",immobilier:"Inmobiliaria",auto_ecole:"Autoescuela",demenagement:"Mudanzas",nettoyage:"Limpieza",location:"Alquiler de equipos",sante_privee:"Clínica"},
+en:{btp:"Building / renovation",energie:"Heating / solar",immobilier:"Estate agency",auto_ecole:"Driving school",demenagement:"Removals",nettoyage:"Cleaning",location:"Equipment hire",sante_privee:"Clinic"}};
+function echelle(f){const p=f.parentElement;f.style.transform=`scale(${p.clientWidth/1400})`;}
+function langue(l){
+  if(!T[l]) l="fr"; const t0=T[l]; document.documentElement.lang=l;
+  const nb=x=>typeof x==="string"?(l==="fr"?x.replace(/ ([:?!;»])/g,"\u00a0$1").replace(/« /g,"«\u00a0"):x):Array.isArray(x)?x.map(nb):x;
+  const t=Object.fromEntries(Object.entries(t0).map(([k,v])=>[k,k.startsWith("mail")?v:nb(v)]));
+  document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=t[e.dataset.t]??"";});
+  document.querySelectorAll(".langues button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+  document.getElementById("inclus").innerHTML=t.inc.map(([i,a,b])=>`<li><span class="i">${i}</span><div><b>${a}</b><span>${b}</span></div></li>`).join("");
+  document.getElementById("faqListe").innerHTML=t.faq.map(([q,r])=>`<details><summary>${q}</summary><p>${r}</p></details>`).join("");
+  document.getElementById("grille").innerHTML=METIERS.map(m=>`<a class="ex" href="exemples/${l}-${m}.html" target="_blank" rel="noopener"><div class="ap"><iframe loading="lazy" tabindex="-1" src="exemples/${l}-${m}.html" title=""></iframe></div><div class="co"><b>${NOMS[l][m]}</b><span>${t.ex} →</span></div></a>`).join("");
+  const h=document.getElementById("heroFrame"); const src=`exemples/${l}-btp.html`; if(!h.src.endsWith(src)) h.src=src;
+  document.getElementById("mailto").href=`mailto:david@kalibrastudio.com?subject=${encodeURIComponent(t.mailSujet)}&body=${encodeURIComponent(t.mailCorps)}`;
+  document.title={fr:"Kalibra Studio — logiciels de gestion sur mesure pour PME",es:"Kalibra Studio — software de gestión a medida para pymes",en:"Kalibra Studio — custom business software for small companies"}[l];
+  requestAnimationFrame(()=>document.querySelectorAll("iframe").forEach(echelle));
+  try{localStorage.setItem("lg",l)}catch(e){}
+}
+document.querySelectorAll(".langues button").forEach(b=>b.onclick=()=>langue(b.dataset.l));
+addEventListener("resize",()=>document.querySelectorAll("iframe").forEach(echelle));
+const q=new URLSearchParams(location.search).get("lang");
+let init=q; try{init=init||localStorage.getItem("lg")}catch(e){}
+init=init||(navigator.language||"fr").slice(0,2);
+langue(["fr","es","en"].includes(init)?init:"en");
+</script>
+</body>
+</html>
