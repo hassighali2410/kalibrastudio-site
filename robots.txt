@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /exemples/
+Sitemap: https://kalibrastudio.com/sitemap.xml
