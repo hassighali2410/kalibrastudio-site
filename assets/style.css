@@ -129,8 +129,8 @@ section{padding:clamp(64px,8vw,112px) 0}
 
 /* méthode */
 .frise{display:grid;gap:0;counter-reset:x;max-width:860px}
-.frise div{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:28px 0;border-bottom:1px solid var(--ligne);position:relative}
-.frise div::before{counter-increment:x;content:counter(x);width:48px;height:48px;border-radius:50%;background:var(--encre);color:var(--or);display:grid;place-items:center;font:600 18px Fraunces,serif}
+.frise>div{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:28px 0;border-bottom:1px solid var(--ligne);position:relative}
+.frise>div::before{counter-increment:x;content:counter(x);width:48px;height:48px;border-radius:50%;background:var(--encre);color:var(--or);display:grid;place-items:center;font:600 18px Fraunces,serif}
 .frise h3{margin-bottom:6px}
 
 /* offre */
